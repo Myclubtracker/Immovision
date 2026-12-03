@@ -28,22 +28,29 @@ export default function EditeurProjet() {
 
   // Chargement / création
   useEffect(() => {
-    if (id === 'nouveau') {
-      const p = nouveauProjet();
-      sauverProjet(p);
-      router.replace(`/projet/${p.id}`);
-      return;
-    }
-    const p = getProjet(id);
-    if (p) setProjet(p);
-    else setIntrouvable(true);
+    let actif = true;
+    (async () => {
+      if (id === 'nouveau') {
+        const p = nouveauProjet();
+        await sauverProjet(p);
+        router.replace(`/projet/${p.id}`);
+        return;
+      }
+      const p = await getProjet(id);
+      if (!actif) return;
+      if (p) setProjet(p);
+      else setIntrouvable(true);
+    })();
+    return () => { actif = false; };
   }, [id, router]);
 
   // Mise à jour + sauvegarde locale
   const maj = useCallback((fn) => {
     setProjet((prev) => {
       const suivant = typeof fn === 'function' ? fn(prev) : { ...prev, ...fn };
-      if (!sauverProjet(suivant)) flash('Stockage local plein : supprimez d’anciens projets.');
+      sauverProjet(suivant).then((ok) => {
+        if (!ok) flash('Espace de stockage plein : supprimez d’anciens projets.');
+      });
       return suivant;
     });
   }, []);
