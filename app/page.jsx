@@ -9,11 +9,13 @@ import { versionActive } from '@/lib/exportPdf';
 // Accueil : Mes projets (miniature avant / après)
 export default function Accueil() {
   const [projets, setProjets] = useState(null);
+  const [aConfirmer, setAConfirmer] = useState(null); // id du projet en attente de confirmation
   useEffect(() => setProjets(listerProjets()), []);
 
+  // Suppression avec confirmation intégrée (pas de fenêtre du navigateur)
   const supprimer = (id) => {
-    if (!confirm('Supprimer ce projet ?')) return;
     supprimerProjet(id);
+    setAConfirmer(null);
     setProjets(listerProjets());
   };
 
@@ -40,7 +42,16 @@ export default function Accueil() {
           const apres = versionActive(p)?.url;
           const total = calculerBudget({ modifications: p.modifications, totalMeubles: totalMeubles(p.meublesSelectionnes), margePct: p.budget?.margePct }).total;
           return (
-            <article key={p.id} className="carte overflow-hidden">
+            <article key={p.id} className="carte relative overflow-hidden">
+              {/* Croix de suppression rapide */}
+              <button
+                onClick={() => setAConfirmer(p.id)}
+                aria-label={`Supprimer ${p.nom}`}
+                title="Supprimer ce projet"
+                className="absolute right-2 top-2 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-white/95 text-xl leading-none text-noir shadow-douce transition hover:bg-[#9B2C2C] hover:text-white"
+              >
+                ×
+              </button>
               <Link href={`/projet/${p.id}`} className="grid grid-cols-2 gap-px bg-ligne">
                 <Mini src={p.photoOriginale || UPLOAD.demoImage} badge="AVANT" />
                 <Mini src={apres || p.photoOriginale || UPLOAD.demoImage} badge="APRÈS" />
@@ -52,10 +63,18 @@ export default function Accueil() {
                     {PIECES.find((x) => x.id === p.typePiece)?.label} · {new Date(p.date).toLocaleDateString('fr-BE')} · {p.versionsIA.length} version{p.versionsIA.length > 1 ? 's' : ''}
                   </p>
                 </div>
-                <div className="text-right">
-                  <p className="font-semibold text-or">{formatPrix(total)}</p>
-                  <button onClick={() => supprimer(p.id)} className="text-[11px] text-doux hover:text-noir">Supprimer</button>
-                </div>
+                <p className="shrink-0 font-semibold text-or">{formatPrix(total)}</p>
+              </div>
+              <div className="flex gap-2 border-t border-ligne px-4 py-3">
+                {aConfirmer === p.id ? (
+                  <>
+                    <span className="flex-1 self-center text-sm">Supprimer définitivement ?</span>
+                    <button onClick={() => setAConfirmer(null)} className="btn-ligne px-3 py-2">Annuler</button>
+                    <button onClick={() => supprimer(p.id)} className="rounded-bouton bg-[#9B2C2C] px-3 py-2 text-sm font-medium text-white hover:bg-[#7F1D1D]">Supprimer</button>
+                  </>
+                ) : (
+                  <Link href={`/projet/${p.id}`} className="btn-noir flex-1 text-center">Ouvrir</Link>
+                )}
               </div>
             </article>
           );
