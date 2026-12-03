@@ -10,13 +10,15 @@ import { versionActive } from '@/lib/exportPdf';
 export default function Accueil() {
   const [projets, setProjets] = useState(null);
   const [aConfirmer, setAConfirmer] = useState(null); // id du projet en attente de confirmation
-  useEffect(() => setProjets(listerProjets()), []);
+  useEffect(() => {
+    listerProjets().then(setProjets);
+  }, []);
 
   // Suppression avec confirmation intégrée (pas de fenêtre du navigateur)
-  const supprimer = (id) => {
-    supprimerProjet(id);
+  const supprimer = async (id) => {
+    await supprimerProjet(id);
     setAConfirmer(null);
-    setProjets(listerProjets());
+    setProjets(await listerProjets());
   };
 
   return (
