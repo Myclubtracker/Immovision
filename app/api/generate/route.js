@@ -7,6 +7,28 @@ export const maxDuration = 60; // génération 10-20 s
 
 const FAL_MODELE = 'fal-ai/flux-pro/kontext'; // modèle d'édition, pas de génération from scratch
 
+// Lit une variable : process.env (local / Node) puis secrets Cloudflare
+async function lireEnv(nom) {
+  if (process.env[nom]) return process.env[nom];
+  try {
+    const { getCloudflareContext } = await import('@opennextjs/cloudflare');
+    const { env } = await getCloudflareContext({ async: true });
+    return env?.[nom];
+  } catch {
+    return undefined;
+  }
+}
+
+// GET /api/generate : diagnostic (ne révèle jamais la clé)
+export async function GET() {
+  const provider = ((await lireEnv('AI_PROVIDER')) || 'fal.ai').toLowerCase();
+  return NextResponse.json({
+    provider,
+    cleFal: Boolean(await lireEnv('FAL_KEY')),
+    cleOpenAI: Boolean(await lireEnv('OPENAI_API_KEY')),
+  });
+}
+
 export async function POST(req) {
   let body;
   try {
@@ -19,15 +41,17 @@ export async function POST(req) {
     return NextResponse.json({ error: 'image_url et promptIA requis' }, { status: 400 });
   }
 
-  const provider = (process.env.AI_PROVIDER || 'fal.ai').toLowerCase();
+  const provider = ((await lireEnv('AI_PROVIDER')) || 'fal.ai').toLowerCase();
 
   try {
     if (provider === 'openai') {
-      if (!process.env.OPENAI_API_KEY) return demo(image_url, 'openai');
-      return NextResponse.json({ url: await openaiEdit(image_url, promptIA), demo: false, provider, typePiece });
+      const cle = await lireEnv('OPENAI_API_KEY');
+      if (!cle) return demo(image_url, 'openai');
+      return NextResponse.json({ url: await openaiEdit(image_url, promptIA, cle), demo: false, provider, typePiece });
     }
-    if (!process.env.FAL_KEY) return demo(image_url, 'fal.ai');
-    return NextResponse.json({ url: await falKontext(image_url, promptIA), demo: false, provider, typePiece });
+    const cle = await lireEnv('FAL_KEY');
+    if (!cle) return demo(image_url, 'fal.ai');
+    return NextResponse.json({ url: await falKontext(image_url, promptIA, cle), demo: false, provider, typePiece });
   } catch (e) {
     console.error('[generate]', e);
     return NextResponse.json({ error: e.message || 'Erreur IA' }, { status: 502 });
@@ -40,10 +64,10 @@ function demo(image_url, provider) {
 }
 
 // fal.ai FLUX Kontext : endpoint synchrone
-async function falKontext(image_url, prompt) {
+async function falKontext(image_url, prompt, cle) {
   const r = await fetch(`https://fal.run/${FAL_MODELE}`, {
     method: 'POST',
-    headers: { Authorization: `Key ${process.env.FAL_KEY}`, 'Content-Type': 'application/json' },
+    headers: { Authorization: `Key ${cle.trim()}`, 'Content-Type': 'application/json' },
     body: JSON.stringify({
       prompt,
       image_url, // URL publique ou data URI
@@ -61,7 +85,7 @@ async function falKontext(image_url, prompt) {
 }
 
 // OpenAI gpt-image-1 (édition) : prévu pour plus tard via AI_PROVIDER=openai
-async function openaiEdit(image_url, prompt) {
+async function openaiEdit(image_url, prompt, cle) {
   const img = await fetch(image_url);
   if (!img.ok) throw new Error('Image source inaccessible');
   const form = new FormData();
@@ -70,7 +94,7 @@ async function openaiEdit(image_url, prompt) {
   form.append('image', new Blob([await img.arrayBuffer()], { type: 'image/jpeg' }), 'photo.jpg');
   const r = await fetch('https://api.openai.com/v1/images/edits', {
     method: 'POST',
-    headers: { Authorization: `Bearer ${process.env.OPENAI_API_KEY}` },
+    headers: { Authorization: `Bearer ${cle.trim()}` },
     body: form,
   });
   const data = await r.json().catch(() => ({}));
