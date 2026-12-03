@@ -1,0 +1,660 @@
+[
+  {
+    "id": "MDSM-001",
+    "marque": "Maisons du Monde",
+    "nom": "Canapé Rafaelle 3 places velours",
+    "categorie": "canapé",
+    "piece": [
+      "salon"
+    ],
+    "prix": 899,
+    "dimensions": "210x95x85 cm",
+    "couleurs": [
+      "vert",
+      "terracotta",
+      "beige"
+    ],
+    "style": [
+      "bohème",
+      "luxe",
+      "moderne"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/canape-rafaelle-velours-vert.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/canape-rafaelle-velours-vert.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-002",
+    "marque": "Maisons du Monde",
+    "nom": "Canapé d'angle Oslo",
+    "categorie": "canapé",
+    "piece": [
+      "salon"
+    ],
+    "prix": 1299,
+    "dimensions": "260x170x85 cm",
+    "couleurs": [
+      "gris",
+      "beige"
+    ],
+    "style": [
+      "scandinave",
+      "moderne",
+      "familial"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/canape-angle-oslo-gris.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/canape-angle-oslo-gris.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-003",
+    "marque": "Maisons du Monde",
+    "nom": "Canapé convertible Billy",
+    "categorie": "canapé",
+    "piece": [
+      "salon",
+      "chambre"
+    ],
+    "prix": 749,
+    "dimensions": "200x90x85 cm",
+    "couleurs": [
+      "gris",
+      "bleu"
+    ],
+    "style": [
+      "moderne",
+      "familial"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/canape-convertible-billy-gris.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/canape-convertible-billy-gris.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-004",
+    "marque": "Maisons du Monde",
+    "nom": "Fauteuil Bali rotin",
+    "categorie": "fauteuil",
+    "piece": [
+      "salon",
+      "chambre"
+    ],
+    "prix": 349,
+    "dimensions": "70x75x85 cm",
+    "couleurs": [
+      "naturel",
+      "noir"
+    ],
+    "style": [
+      "bohème",
+      "scandinave"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/fauteuil-bali-rotin-naturel.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/fauteuil-bali-rotin-naturel.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-005",
+    "marque": "Maisons du Monde",
+    "nom": "Fauteuil velours Léonie",
+    "categorie": "fauteuil",
+    "piece": [
+      "salon",
+      "chambre"
+    ],
+    "prix": 299,
+    "dimensions": "75x80x85 cm",
+    "couleurs": [
+      "rose",
+      "vert",
+      "moutarde"
+    ],
+    "style": [
+      "bohème",
+      "luxe"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/fauteuil-velours-leonie-rose.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/fauteuil-velours-leonie-rose.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-006",
+    "marque": "Maisons du Monde",
+    "nom": "Table basse Bali manguier",
+    "categorie": "table basse",
+    "piece": [
+      "salon"
+    ],
+    "prix": 329,
+    "dimensions": "120x60x40 cm",
+    "couleurs": [
+      "manguier"
+    ],
+    "style": [
+      "bohème",
+      "industriel"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/table-basse-bali-manguier.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/table-basse-bali-manguier.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-007",
+    "marque": "Maisons du Monde",
+    "nom": "Table basse Elio marbre",
+    "categorie": "table basse",
+    "piece": [
+      "salon"
+    ],
+    "prix": 279,
+    "dimensions": "110x60x38 cm",
+    "couleurs": [
+      "blanc",
+      "noir"
+    ],
+    "style": [
+      "luxe",
+      "moderne"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/table-basse-elio-marbre-blanc.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/table-basse-elio-marbre-blanc.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-008",
+    "marque": "Maisons du Monde",
+    "nom": "Table à manger Bali 8 pers.",
+    "categorie": "table à manger",
+    "piece": [
+      "salle à manger"
+    ],
+    "prix": 699,
+    "dimensions": "200x100x75 cm",
+    "couleurs": [
+      "manguier"
+    ],
+    "style": [
+      "bohème",
+      "familial"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/table-bali-8-pers-manguier.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/table-bali-8-pers-manguier.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-009",
+    "marque": "Maisons du Monde",
+    "nom": "Table à manger Industria métal",
+    "categorie": "table à manger",
+    "piece": [
+      "salle à manger"
+    ],
+    "prix": 549,
+    "dimensions": "180x90x75 cm",
+    "couleurs": [
+      "noir",
+      "bois"
+    ],
+    "style": [
+      "industriel",
+      "moderne"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/table-industria-metal-bois.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/table-industria-metal-bois.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-010",
+    "marque": "Maisons du Monde",
+    "nom": "Chaise Bali rotin",
+    "categorie": "chaise",
+    "piece": [
+      "salle à manger"
+    ],
+    "prix": 129,
+    "dimensions": "48x55x85 cm",
+    "couleurs": [
+      "naturel"
+    ],
+    "style": [
+      "bohème",
+      "scandinave"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/chaise-bali-rotin.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/chaise-bali-rotin.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-011",
+    "marque": "Maisons du Monde",
+    "nom": "Chaise velours June",
+    "categorie": "chaise",
+    "piece": [
+      "salle à manger"
+    ],
+    "prix": 89,
+    "dimensions": "47x55x82 cm",
+    "couleurs": [
+      "vert",
+      "beige",
+      "terracotta"
+    ],
+    "style": [
+      "bohème",
+      "luxe"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/chaise-velours-june-vert.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/chaise-velours-june-vert.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-012",
+    "marque": "Maisons du Monde",
+    "nom": "Lit Bali 160x200 manguier",
+    "categorie": "lit",
+    "piece": [
+      "chambre"
+    ],
+    "prix": 799,
+    "dimensions": "170x210x90 cm",
+    "couleurs": [
+      "manguier"
+    ],
+    "style": [
+      "bohème",
+      "luxe"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/lit-bali-160-manguier.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/lit-bali-160-manguier.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-013",
+    "marque": "Maisons du Monde",
+    "nom": "Lit velours Céleste 160",
+    "categorie": "lit",
+    "piece": [
+      "chambre"
+    ],
+    "prix": 649,
+    "dimensions": "170x210x95 cm",
+    "couleurs": [
+      "beige",
+      "gris"
+    ],
+    "style": [
+      "luxe",
+      "moderne"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/lit-velours-celeste-beige.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/lit-velours-celeste-beige.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-014",
+    "marque": "Maisons du Monde",
+    "nom": "Armoire Bali 3 portes",
+    "categorie": "armoire",
+    "piece": [
+      "chambre"
+    ],
+    "prix": 899,
+    "dimensions": "180x60x210 cm",
+    "couleurs": [
+      "manguier"
+    ],
+    "style": [
+      "bohème",
+      "familial"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/armoire-bali-3-portes-manguier.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/armoire-bali-3-portes-manguier.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-015",
+    "marque": "Maisons du Monde",
+    "nom": "Commode 6 tiroirs Industria",
+    "categorie": "commode",
+    "piece": [
+      "chambre",
+      "salon"
+    ],
+    "prix": 499,
+    "dimensions": "150x45x80 cm",
+    "couleurs": [
+      "bois",
+      "noir"
+    ],
+    "style": [
+      "industriel",
+      "moderne"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/commode-industria-6-tiroirs.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/commode-industria-6-tiroirs.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-016",
+    "marque": "Maisons du Monde",
+    "nom": "Meuble TV Bali",
+    "categorie": "meuble TV",
+    "piece": [
+      "salon"
+    ],
+    "prix": 449,
+    "dimensions": "180x45x55 cm",
+    "couleurs": [
+      "manguier"
+    ],
+    "style": [
+      "bohème"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/meuble-tv-bali-manguier.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/meuble-tv-bali-manguier.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-017",
+    "marque": "Maisons du Monde",
+    "nom": "Bibliothèque Bali",
+    "categorie": "bibliothèque",
+    "piece": [
+      "salon",
+      "bureau"
+    ],
+    "prix": 379,
+    "dimensions": "120x35x190 cm",
+    "couleurs": [
+      "manguier"
+    ],
+    "style": [
+      "bohème",
+      "industriel"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/bibliotheque-bali-manguier.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/bibliotheque-bali-manguier.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-018",
+    "marque": "Maisons du Monde",
+    "nom": "Bureau Bali manguier",
+    "categorie": "bureau",
+    "piece": [
+      "bureau",
+      "chambre"
+    ],
+    "prix": 399,
+    "dimensions": "120x60x75 cm",
+    "couleurs": [
+      "manguier"
+    ],
+    "style": [
+      "bohème"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/bureau-bali-manguier.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/bureau-bali-manguier.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-019",
+    "marque": "Maisons du Monde",
+    "nom": "Bureau industriel Industria",
+    "categorie": "bureau",
+    "piece": [
+      "bureau"
+    ],
+    "prix": 329,
+    "dimensions": "140x65x75 cm",
+    "couleurs": [
+      "noir",
+      "bois"
+    ],
+    "style": [
+      "industriel",
+      "moderne"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/bureau-industria-metal.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/bureau-industria-metal.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-020",
+    "marque": "Maisons du Monde",
+    "nom": "Lampadaire Bali bambou",
+    "categorie": "lampe",
+    "piece": [
+      "salon",
+      "chambre"
+    ],
+    "prix": 149,
+    "dimensions": "45x160 cm",
+    "couleurs": [
+      "naturel"
+    ],
+    "style": [
+      "bohème",
+      "scandinave"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/lampadaire-bali-bambou.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/lampadaire-bali-bambou.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-021",
+    "marque": "Maisons du Monde",
+    "nom": "Suspension rotin Bali",
+    "categorie": "lampe",
+    "piece": [
+      "salon",
+      "salle à manger"
+    ],
+    "prix": 99,
+    "dimensions": "50x40 cm",
+    "couleurs": [
+      "naturel"
+    ],
+    "style": [
+      "bohème"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/suspension-rotin-bali.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/suspension-rotin-bali.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-022",
+    "marque": "Maisons du Monde",
+    "nom": "Tapis Berbère Kilim",
+    "categorie": "tapis",
+    "piece": [
+      "salon",
+      "chambre"
+    ],
+    "prix": 199,
+    "dimensions": "200x300 cm",
+    "couleurs": [
+      "beige",
+      "terracotta"
+    ],
+    "style": [
+      "bohème"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/tapis-berbere-kilim-beige.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/tapis-berbere-kilim-beige.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-023",
+    "marque": "Maisons du Monde",
+    "nom": "Tapis velours Zara",
+    "categorie": "tapis",
+    "piece": [
+      "salon"
+    ],
+    "prix": 249,
+    "dimensions": "200x290 cm",
+    "couleurs": [
+      "vert",
+      "rose"
+    ],
+    "style": [
+      "luxe",
+      "bohème"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/tapis-velours-zara-vert.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/tapis-velours-zara-vert.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-024",
+    "marque": "Maisons du Monde",
+    "nom": "Rideaux lin lavé Bali",
+    "categorie": "rideaux",
+    "piece": [
+      "salon",
+      "chambre"
+    ],
+    "prix": 59,
+    "dimensions": "140x270 cm",
+    "couleurs": [
+      "blanc",
+      "beige"
+    ],
+    "style": [
+      "bohème",
+      "scandinave"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/rideaux-lin-lave-bali-blanc.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/rideaux-lin-lave-bali-blanc.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-025",
+    "marque": "Maisons du Monde",
+    "nom": "Cuisine Bali manguier complète",
+    "categorie": "cuisine complète",
+    "piece": [
+      "cuisine"
+    ],
+    "prix": 3299,
+    "dimensions": "300x60x220 cm",
+    "couleurs": [
+      "manguier"
+    ],
+    "style": [
+      "bohème",
+      "luxe"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/cuisine-bali-manguier-complete.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/cuisine-bali-manguier-complete.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-026",
+    "marque": "Maisons du Monde",
+    "nom": "Îlot central Industria",
+    "categorie": "îlot",
+    "piece": [
+      "cuisine"
+    ],
+    "prix": 899,
+    "dimensions": "150x80x90 cm",
+    "couleurs": [
+      "noir",
+      "bois"
+    ],
+    "style": [
+      "industriel",
+      "luxe"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/ilot-central-industria-noir.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/ilot-central-industria-noir.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-027",
+    "marque": "Maisons du Monde",
+    "nom": "Miroir soleil Bali",
+    "categorie": "déco",
+    "piece": [
+      "salon",
+      "chambre"
+    ],
+    "prix": 79,
+    "dimensions": "80x80 cm",
+    "couleurs": [
+      "doré",
+      "naturel"
+    ],
+    "style": [
+      "bohème",
+      "luxe"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/miroir-soleil-bali-dore.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/miroir-soleil-bali-dore.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-028",
+    "marque": "Maisons du Monde",
+    "nom": "Table de chevet Bali",
+    "categorie": "table de chevet",
+    "piece": [
+      "chambre"
+    ],
+    "prix": 129,
+    "dimensions": "45x35x60 cm",
+    "couleurs": [
+      "manguier"
+    ],
+    "style": [
+      "bohème"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/table-chevet-bali-manguier.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/table-chevet-bali-manguier.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-029",
+    "marque": "Maisons du Monde",
+    "nom": "Canapé velours 2 places Lina",
+    "categorie": "canapé",
+    "piece": [
+      "salon"
+    ],
+    "prix": 649,
+    "dimensions": "170x90x85 cm",
+    "couleurs": [
+      "vert",
+      "beige"
+    ],
+    "style": [
+      "bohème",
+      "luxe"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/canape-velours-lina-vert.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/canape-velours-lina-vert.htm",
+    "en_stock": true
+  },
+  {
+    "id": "MDSM-030",
+    "marque": "Maisons du Monde",
+    "nom": "Étagère murale Bali",
+    "categorie": "étagère",
+    "piece": [
+      "salon",
+      "bureau"
+    ],
+    "prix": 89,
+    "dimensions": "100x25x100 cm",
+    "couleurs": [
+      "manguier"
+    ],
+    "style": [
+      "bohème"
+    ],
+    "image_url": "https://medias.maisonsdumonde.com/image/upload/etagere-murale-bali-manguier.jpg",
+    "lien_produit": "https://www.maisonsdumonde.com/be/fr/p/etagere-murale-bali-manguier.htm",
+    "en_stock": true
+  }
+]

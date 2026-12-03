@@ -1,0 +1,692 @@
+[
+  {
+    "id": "IKEA-001",
+    "marque": "IKEA",
+    "nom": "Canapé KLIPPAN 2 places",
+    "categorie": "canapé",
+    "piece": [
+      "salon"
+    ],
+    "prix": 399,
+    "dimensions": "180x88x66 cm",
+    "couleurs": [
+      "gris",
+      "beige",
+      "bleu"
+    ],
+    "style": [
+      "scandinave",
+      "moderne",
+      "familial"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/klippan-canape-2-places-vissle-gris-00241536.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/klippan-canape-2-places-vissle-gris-00241536/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-002",
+    "marque": "IKEA",
+    "nom": "Canapé SÖDERHAMN 3 places",
+    "categorie": "canapé",
+    "piece": [
+      "salon"
+    ],
+    "prix": 899,
+    "dimensions": "207x99x83 cm",
+    "couleurs": [
+      "gris",
+      "beige",
+      "vert"
+    ],
+    "style": [
+      "moderne",
+      "scandinave"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/soederhamn-canape-3-places-vissle-gris-104.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/soederhamn-canape-3-places-vissle-gris-104/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-003",
+    "marque": "IKEA",
+    "nom": "Canapé d'angle VIMLE",
+    "categorie": "canapé",
+    "piece": [
+      "salon"
+    ],
+    "prix": 1299,
+    "dimensions": "235x98x83 cm",
+    "couleurs": [
+      "gris",
+      "beige"
+    ],
+    "style": [
+      "moderne",
+      "familial",
+      "luxe"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/vimle-canape-angle-hallarp-gris-394.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/vimle-canape-angle-hallarp-gris-394/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-004",
+    "marque": "IKEA",
+    "nom": "Canapé-lit FRIHETEN",
+    "categorie": "canapé",
+    "piece": [
+      "salon",
+      "chambre"
+    ],
+    "prix": 799,
+    "dimensions": "200x88x84 cm",
+    "couleurs": [
+      "gris",
+      "noir"
+    ],
+    "style": [
+      "moderne",
+      "familial"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/friheten-canape-lit-skiftebo-gris-fonce-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/friheten-canape-lit-skiftebo-gris-fonce-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-005",
+    "marque": "IKEA",
+    "nom": "Fauteuil POÄNG",
+    "categorie": "fauteuil",
+    "piece": [
+      "salon",
+      "chambre",
+      "bureau"
+    ],
+    "prix": 129,
+    "dimensions": "68x82x100 cm",
+    "couleurs": [
+      "chêne",
+      "noir",
+      "beige"
+    ],
+    "style": [
+      "scandinave",
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/poang-fauteuil-plaque-chene-blanchi-knisa-beige-clair-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/poang-fauteuil-plaque-chene-blanchi-knisa-beige-clair-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-006",
+    "marque": "IKEA",
+    "nom": "Fauteuil STRANDMON",
+    "categorie": "fauteuil",
+    "piece": [
+      "salon",
+      "chambre"
+    ],
+    "prix": 249,
+    "dimensions": "82x96x101 cm",
+    "couleurs": [
+      "vert",
+      "beige",
+      "gris"
+    ],
+    "style": [
+      "scandinave",
+      "luxe"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/strandmon-fauteuil-djuparp-vert-fonce-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/strandmon-fauteuil-djuparp-vert-fonce-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-007",
+    "marque": "IKEA",
+    "nom": "Table basse LACK",
+    "categorie": "table basse",
+    "piece": [
+      "salon"
+    ],
+    "prix": 19.99,
+    "dimensions": "55x55x45 cm",
+    "couleurs": [
+      "blanc",
+      "noir",
+      "chêne"
+    ],
+    "style": [
+      "moderne",
+      "scandinave"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/lack-table-basse-blanc-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/lack-table-basse-blanc-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-008",
+    "marque": "IKEA",
+    "nom": "Table basse STOCKHOLM",
+    "categorie": "table basse",
+    "piece": [
+      "salon"
+    ],
+    "prix": 249,
+    "dimensions": "180x59x40 cm",
+    "couleurs": [
+      "noyer"
+    ],
+    "style": [
+      "luxe",
+      "moderne",
+      "scandinave"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/stockholm-table-basse-plaque-noyer-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/stockholm-table-basse-plaque-noyer-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-009",
+    "marque": "IKEA",
+    "nom": "Table à manger MELLTORP",
+    "categorie": "table à manger",
+    "piece": [
+      "salle à manger",
+      "cuisine"
+    ],
+    "prix": 69,
+    "dimensions": "125x75x74 cm",
+    "couleurs": [
+      "blanc",
+      "noir"
+    ],
+    "style": [
+      "moderne",
+      "scandinave"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/melltorp-table-blanc-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/melltorp-table-blanc-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-010",
+    "marque": "IKEA",
+    "nom": "Table à manger INGATORP extensible",
+    "categorie": "table à manger",
+    "piece": [
+      "salle à manger"
+    ],
+    "prix": 399,
+    "dimensions": "155-215x87x74 cm",
+    "couleurs": [
+      "blanc",
+      "noir"
+    ],
+    "style": [
+      "scandinave",
+      "familial"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/ingatorp-table-extensible-blanc-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/ingatorp-table-extensible-blanc-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-011",
+    "marque": "IKEA",
+    "nom": "Chaise ADDE",
+    "categorie": "chaise",
+    "piece": [
+      "salle à manger",
+      "bureau",
+      "cuisine"
+    ],
+    "prix": 12,
+    "dimensions": "47x49x79 cm",
+    "couleurs": [
+      "blanc",
+      "noir",
+      "rouge"
+    ],
+    "style": [
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/adde-chaise-blanc-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/adde-chaise-blanc-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-012",
+    "marque": "IKEA",
+    "nom": "Chaise LACKO / TARVA",
+    "categorie": "chaise",
+    "piece": [
+      "salle à manger"
+    ],
+    "prix": 39,
+    "dimensions": "45x49x90 cm",
+    "couleurs": [
+      "chêne",
+      "blanc"
+    ],
+    "style": [
+      "scandinave"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/tarva-chaise-pin-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/tarva-chaise-pin-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-013",
+    "marque": "IKEA",
+    "nom": "Lit MALM 160x200",
+    "categorie": "lit",
+    "piece": [
+      "chambre"
+    ],
+    "prix": 299,
+    "dimensions": "209x172x100 cm",
+    "couleurs": [
+      "blanc",
+      "chêne",
+      "noir"
+    ],
+    "style": [
+      "moderne",
+      "scandinave"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/malm-cadre-lit-blanc-160x200-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/malm-cadre-lit-blanc-160x200-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-014",
+    "marque": "IKEA",
+    "nom": "Lit TARVA 160x200",
+    "categorie": "lit",
+    "piece": [
+      "chambre"
+    ],
+    "prix": 199,
+    "dimensions": "211x170x88 cm",
+    "couleurs": [
+      "pin"
+    ],
+    "style": [
+      "scandinave",
+      "bohème"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/tarva-cadre-lit-pin-160x200-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/tarva-cadre-lit-pin-160x200-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-015",
+    "marque": "IKEA",
+    "nom": "Armoire PAX 200",
+    "categorie": "armoire",
+    "piece": [
+      "chambre"
+    ],
+    "prix": 450,
+    "dimensions": "200x58x236 cm",
+    "couleurs": [
+      "blanc",
+      "chêne",
+      "gris"
+    ],
+    "style": [
+      "moderne",
+      "familial"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/pax-armoire-blanc-200-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/pax-armoire-blanc-200-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-016",
+    "marque": "IKEA",
+    "nom": "Commode MALM 6 tiroirs",
+    "categorie": "commode",
+    "piece": [
+      "chambre",
+      "salon"
+    ],
+    "prix": 149,
+    "dimensions": "160x48x78 cm",
+    "couleurs": [
+      "blanc",
+      "chêne",
+      "noir"
+    ],
+    "style": [
+      "moderne",
+      "scandinave"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/malm-commode-6-tiroirs-blanc-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/malm-commode-6-tiroirs-blanc-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-017",
+    "marque": "IKEA",
+    "nom": "Meuble TV BESTÅ",
+    "categorie": "meuble TV",
+    "piece": [
+      "salon"
+    ],
+    "prix": 199,
+    "dimensions": "180x40x64 cm",
+    "couleurs": [
+      "blanc",
+      "noir",
+      "chêne"
+    ],
+    "style": [
+      "moderne",
+      "luxe"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/besta-meuble-tv-blanc-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/besta-meuble-tv-blanc-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-018",
+    "marque": "IKEA",
+    "nom": "Bibliothèque KALLAX 4x4",
+    "categorie": "bibliothèque",
+    "piece": [
+      "salon",
+      "bureau"
+    ],
+    "prix": 119,
+    "dimensions": "147x147x39 cm",
+    "couleurs": [
+      "blanc",
+      "noir",
+      "chêne"
+    ],
+    "style": [
+      "moderne",
+      "scandinave"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/kallax-bibliotheque-blanc-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/kallax-bibliotheque-blanc-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-019",
+    "marque": "IKEA",
+    "nom": "Bureau MICKE",
+    "categorie": "bureau",
+    "piece": [
+      "bureau",
+      "chambre"
+    ],
+    "prix": 99,
+    "dimensions": "105x50x75 cm",
+    "couleurs": [
+      "blanc",
+      "noir",
+      "chêne"
+    ],
+    "style": [
+      "moderne",
+      "scandinave"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/micke-bureau-blanc-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/micke-bureau-blanc-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-020",
+    "marque": "IKEA",
+    "nom": "Bureau BEKANT",
+    "categorie": "bureau",
+    "piece": [
+      "bureau"
+    ],
+    "prix": 229,
+    "dimensions": "160x80x73 cm",
+    "couleurs": [
+      "blanc",
+      "gris"
+    ],
+    "style": [
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/bekant-bureau-blanc-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/bekant-bureau-blanc-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-021",
+    "marque": "IKEA",
+    "nom": "Lampe sur pied SKYMNINGEN / BÅGÅNÄS",
+    "categorie": "lampe",
+    "piece": [
+      "salon",
+      "chambre"
+    ],
+    "prix": 49,
+    "dimensions": "40x160 cm",
+    "couleurs": [
+      "noir",
+      "blanc"
+    ],
+    "style": [
+      "moderne",
+      "industriel"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/bagaanaes-lampadaire-noir-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/bagaanaes-lampadaire-noir-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-022",
+    "marque": "IKEA",
+    "nom": "Suspension RINGSTA / SKYMNINGEN",
+    "categorie": "lampe",
+    "piece": [
+      "salon",
+      "salle à manger"
+    ],
+    "prix": 35,
+    "dimensions": "42x35 cm",
+    "couleurs": [
+      "blanc",
+      "beige"
+    ],
+    "style": [
+      "scandinave",
+      "bohème"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/ringsta-abat-jour-blanc-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/ringsta-abat-jour-blanc-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-023",
+    "marque": "IKEA",
+    "nom": "Tapis STOENSE",
+    "categorie": "tapis",
+    "piece": [
+      "salon",
+      "chambre"
+    ],
+    "prix": 149,
+    "dimensions": "200x300 cm",
+    "couleurs": [
+      "gris",
+      "beige"
+    ],
+    "style": [
+      "scandinave",
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/stoense-tapis-poils-ras-gris-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/stoense-tapis-poils-ras-gris-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-024",
+    "marque": "IKEA",
+    "nom": "Tapis VINDUM",
+    "categorie": "tapis",
+    "piece": [
+      "salon"
+    ],
+    "prix": 299,
+    "dimensions": "200x300 cm",
+    "couleurs": [
+      "beige",
+      "gris"
+    ],
+    "style": [
+      "luxe",
+      "scandinave"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/vindum-tapis-poils-longs-beige-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/vindum-tapis-poils-longs-beige-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-025",
+    "marque": "IKEA",
+    "nom": "Rideaux DYTÅG / MAJGULL",
+    "categorie": "rideaux",
+    "piece": [
+      "salon",
+      "chambre"
+    ],
+    "prix": 29,
+    "dimensions": "145x250 cm",
+    "couleurs": [
+      "gris",
+      "beige",
+      "blanc"
+    ],
+    "style": [
+      "moderne",
+      "scandinave"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/majgull-rideaux-occultants-gris-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/majgull-rideaux-occultants-gris-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-026",
+    "marque": "IKEA",
+    "nom": "Cuisine METOD complète",
+    "categorie": "cuisine complète",
+    "piece": [
+      "cuisine"
+    ],
+    "prix": 2499,
+    "dimensions": "300x60x220 cm",
+    "couleurs": [
+      "blanc",
+      "chêne",
+      "gris"
+    ],
+    "style": [
+      "moderne",
+      "familial",
+      "luxe"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/metod-cuisine-blanc-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/metod-cuisine-blanc-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-027",
+    "marque": "IKEA",
+    "nom": "Îlot central VADHOLMA",
+    "categorie": "îlot",
+    "piece": [
+      "cuisine"
+    ],
+    "prix": 599,
+    "dimensions": "126x79x90 cm",
+    "couleurs": [
+      "chêne",
+      "noir"
+    ],
+    "style": [
+      "industriel",
+      "moderne",
+      "luxe"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/vadholma-ilot-chene-noir-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/vadholma-ilot-chene-noir-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-028",
+    "marque": "IKEA",
+    "nom": "Étagère LACK / BERGSHULT",
+    "categorie": "étagère",
+    "piece": [
+      "salon",
+      "bureau"
+    ],
+    "prix": 25,
+    "dimensions": "120x20 cm",
+    "couleurs": [
+      "blanc",
+      "chêne"
+    ],
+    "style": [
+      "scandinave",
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/bergshult-etagere-blanc-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/bergshult-etagere-blanc-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-029",
+    "marque": "IKEA",
+    "nom": "Table de chevet HEMNES",
+    "categorie": "table de chevet",
+    "piece": [
+      "chambre"
+    ],
+    "prix": 79,
+    "dimensions": "46x35x70 cm",
+    "couleurs": [
+      "blanc",
+      "noir"
+    ],
+    "style": [
+      "scandinave",
+      "familial"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/hemnes-table-de-chevet-blanc-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/hemnes-table-de-chevet-blanc-001/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-030",
+    "marque": "IKEA",
+    "nom": "Canapé 3 places EKTORP",
+    "categorie": "canapé",
+    "piece": [
+      "salon"
+    ],
+    "prix": 699,
+    "dimensions": "218x88x88 cm",
+    "couleurs": [
+      "beige",
+      "gris",
+      "blanc"
+    ],
+    "style": [
+      "familial",
+      "scandinave"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/ektorp-canape-3-places-vittaryd-beige-001.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/ektorp-canape-3-places-vittaryd-beige-001/",
+    "en_stock": true
+  }
+]
