@@ -7,8 +7,10 @@ import CompareSlider from '@/components/CompareSlider';
 import SelectionPanel from '@/components/SelectionPanel';
 import PromptBar from '@/components/PromptBar';
 import UploadDropzone from '@/components/UploadDropzone';
-import { ajouterTravaux, PIECES, UPLOAD } from '@/lib/config';
-import { creerSelection, resoudrePack } from '@/lib/catalog';
+import PhotoReperes from '@/components/PhotoReperes';
+import { ajouterTravaux, getTravauxOption, PIECES, UPLOAD } from '@/lib/config';
+import { creerSelection, getProduit, resoudrePack } from '@/lib/catalog';
+import { cleItem, normaliserPlacement, numeros, placer, travauxPlacable, uid, zoneDepuisPoint } from '@/lib/placement';
 import { buildPrompt, peutGenerer as aDesChangements } from '@/lib/promptBuilder';
 import { getProjet, nouveauProjet, sauverProjet } from '@/lib/storage';
 import { compresser } from '@/lib/image';
@@ -25,6 +27,9 @@ export default function EditeurProjet() {
   const [prompt, setPrompt] = useState('');
   const [enCours, setEnCours] = useState(false);
   const [message, setMessage] = useState('');
+  const [cible, setCible] = useState(null); // { kind, key } élément en cours de placement
+  const [voirReperes, setVoirReperes] = useState(false);
+  const [depuisVersion, setDepuisVersion] = useState(false);
 
   // Chargement / création
   useEffect(() => {
@@ -38,7 +43,7 @@ export default function EditeurProjet() {
       }
       const p = await getProjet(id);
       if (!actif) return;
-      if (p) setProjet(p);
+      if (p) setProjet(normaliserPlacement(p));
       else setIntrouvable(true);
     })();
     return () => { actif = false; };
@@ -91,18 +96,83 @@ export default function EditeurProjet() {
     }
   };
 
-  const onToggleTravaux = (tid) =>
-    maj((p) => ({
-      ...p,
-      modifications: p.modifications.some((m) => m.id === tid)
-        ? p.modifications.filter((m) => m.id !== tid)
-        : ajouterTravaux(p.modifications, tid),
-    }));
+  // Arme un placement ; si un placement précédent n'a pas été fait, il passe en "partout"
+  const armer = (suivant) => {
+    const prec = cible;
+    if (prec && prec.key !== suivant?.key) {
+      maj((p) => {
+        const c = prec.kind === 'travaux' ? 'modifications' : 'meublesSelectionnes';
+        const item = p[c].find((m) => cleItem(m) === prec.key);
+        if (!item || item.zone) return p;
+        if (prec.kind === 'travaux' && suivant?.kind === 'travaux') {
+          const nouveau = p.modifications.find((m) => cleItem(m) === suivant.key);
+          const cle = getTravauxOption(item.id)?.cle;
+          // Nouveau choix de la même famille : l'ancien non placé est abandonné
+          if (cle && nouveau && getTravauxOption(nouveau.id)?.cle === cle) {
+            return { ...p, modifications: p.modifications.filter((m) => cleItem(m) !== prec.key) };
+          }
+        }
+        return placer(p, prec.kind, prec.key, { zone: '' });
+      });
+    }
+    setCible(suivant);
+  };
 
-  const onAjouterMeuble = (mid) =>
-    maj((p) => (p.meublesSelectionnes.some((m) => m.id === mid)
-      ? p
-      : { ...p, meublesSelectionnes: [...p.meublesSelectionnes, creerSelection(mid)].filter(Boolean) }));
+  const champ = (kind) => (kind === 'travaux' ? 'modifications' : 'meublesSelectionnes');
+
+  const onToggleTravaux = (tid) => {
+    if (projet.modifications.some((m) => m.id === tid)) {
+      maj((p) => ({ ...p, modifications: p.modifications.filter((m) => m.id !== tid) }));
+      if (cible && projet.modifications.some((m) => m.id === tid && cleItem(m) === cible.key)) setCible(null);
+      return;
+    }
+    const aPlacer = !!projet.photoOriginale && travauxPlacable(tid);
+    const liste = ajouterTravaux(projet.modifications, tid, { garder: aPlacer });
+    maj((p) => ({ ...p, modifications: liste }));
+    if (aPlacer) armer({ kind: 'travaux', key: cleItem(liste.at(-1)) });
+  };
+
+  const onAjouterMeuble = (mid) => {
+    if (projet.meublesSelectionnes.some((m) => m.id === mid)) return;
+    const sel = creerSelection(mid);
+    if (!sel) return;
+    maj((p) => ({ ...p, meublesSelectionnes: [...p.meublesSelectionnes, sel] }));
+    if (projet.photoOriginale) armer({ kind: 'meuble', key: sel.uid });
+  };
+
+  const onRetirer = (kind) => (key) => {
+    maj((p) => ({ ...p, [champ(kind)]: p[champ(kind)].filter((m) => cleItem(m) !== key) }));
+    if (cible?.key === key) setCible(null);
+  };
+
+  // Même finition / même meuble à un autre endroit
+  const onDupliquer = (kind, key) => {
+    const c = champ(kind);
+    const i = projet[c].findIndex((m) => cleItem(m) === key);
+    if (i < 0) return;
+    const copie = { ...projet[c][i], uid: uid(), zone: '', pt: undefined };
+    maj((p) => {
+      const l = [...p[c]];
+      const j = l.findIndex((m) => cleItem(m) === key);
+      l.splice(j + 1, 0, copie);
+      return { ...p, [c]: l };
+    });
+    if (projet.photoOriginale) armer({ kind, key: copie.uid });
+  };
+
+  const onZone = (kind, key, zone) => {
+    maj((p) => placer(p, kind, key, { zone }));
+    const item = projet[champ(kind)].find((m) => cleItem(m) === key);
+    if (zone === 'point' && !item?.pt && projet.photoOriginale) armer({ kind, key });
+  };
+
+  const onPoint = (pt) => {
+    if (!cible) return;
+    const item = projet[champ(cible.kind)].find((m) => cleItem(m) === cible.key);
+    const zone = zoneDepuisPoint(pt, cible.kind, item?.id);
+    maj((p) => placer(p, cible.kind, cible.key, { zone, pt }));
+    setCible(null);
+  };
 
   const onPack = (packId) => {
     const r = resoudrePack(packId);
@@ -118,7 +188,10 @@ export default function EditeurProjet() {
     if (!promptIA) return;
     setEnCours(true);
     try {
-      const image_url = projet.photoOriginale || new URL(UPLOAD.demoImage, window.location.origin).href;
+      const base = versionActive(projet);
+      const image_url = depuisVersion && base?.url
+        ? base.url
+        : projet.photoOriginale || new URL(UPLOAD.demoImage, window.location.origin).href;
       const r = await fetch('/api/generate', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -154,6 +227,16 @@ export default function EditeurProjet() {
   };
 
   const vActive = versionActive(projet);
+  const num = numeros(projet);
+  const reperes = [
+    ...projet.modifications.map((m) => ({ ...m, kind: 'travaux' })),
+    ...projet.meublesSelectionnes.map((m) => ({ ...m, kind: 'meuble' })),
+  ].map((m) => ({ key: cleItem(m), n: num[cleItem(m)], pt: m.pt, actif: cible?.key === cleItem(m) }));
+  const nbReperes = reperes.filter((x) => x.pt).length;
+  const itemCible = cible && projet[champ(cible.kind)].find((m) => cleItem(m) === cible.key);
+  const labelCible = itemCible
+    ? `${num[cible.key]}. ${cible.kind === 'travaux' ? getTravauxOption(itemCible.id)?.label : getProduit(itemCible.id)?.nom}`
+    : '';
   const avant = projet.photoOriginale || UPLOAD.demoImage;
   const piece = PIECES.find((p) => p.id === projet.typePiece)?.label;
 
@@ -165,11 +248,14 @@ export default function EditeurProjet() {
       onGenerer={generer}
       enCours={enCours}
       peutGenerer={aDesChangements(params)}
+      versionBase={vActive?.id || null}
+      depuisVersion={depuisVersion}
+      setDepuisVersion={setDepuisVersion}
     />
   );
 
   return (
-    <div className="mx-auto grid max-w-[1600px] pb-20 lg:h-[calc(100vh-4rem)] lg:grid-cols-[320px_minmax(0,1fr)_300px] lg:grid-rows-[minmax(0,1fr)] lg:pb-0">
+    <div className="mx-auto grid max-w-[1600px] grid-cols-[minmax(0,1fr)] pb-20 lg:h-[calc(100vh-4rem)] lg:grid-cols-[320px_minmax(0,1fr)_300px] lg:grid-rows-[minmax(0,1fr)] lg:pb-0">
       {/* CENTRE (en premier sur mobile) */}
       <section className="order-1 flex min-h-0 flex-col gap-3 p-4 lg:order-2 lg:p-6">
         <div className="flex items-end justify-between gap-3">
@@ -186,7 +272,29 @@ export default function EditeurProjet() {
 
         <div className="relative aspect-[4/3] w-full lg:aspect-auto lg:min-h-0 lg:flex-1">
           {projet.photoOriginale ? (
-            <CompareSlider avant={avant} apres={vActive?.url} badgeApres={vActive?.demo ? 'APRÈS · DÉMO' : 'APRÈS'} />
+            <>
+              <CompareSlider avant={avant} apres={vActive?.url} badgeApres={vActive?.demo ? 'APRÈS · DÉMO' : 'APRÈS'} />
+              <button
+                onClick={() => setVoirReperes(true)}
+                className="absolute bottom-3 left-3 rounded-full bg-noir/85 px-3 py-1.5 text-xs text-white backdrop-blur hover:bg-noir"
+              >
+                ⌖ Repères{nbReperes ? ` (${nbReperes})` : ''}
+              </button>
+              {(itemCible || voirReperes) && (
+                <PhotoReperes
+                  src={avant}
+                  reperes={reperes}
+                  cible={itemCible ? { label: labelCible } : null}
+                  onPoint={onPoint}
+                  onPasser={() => {
+                    // Pas d'endroit : s'applique partout (remplace l'ancien choix "partout" de la même famille)
+                    if (!itemCible.zone) maj((p) => placer(p, cible.kind, cible.key, { zone: '' }));
+                    setCible(null);
+                  }}
+                  onFermer={() => setVoirReperes(false)}
+                />
+              )}
+            </>
           ) : (
             <div className="relative h-full overflow-hidden rounded-carte bg-lin">
               <img src={UPLOAD.demoImage} alt="Démo" className="absolute inset-0 h-full w-full object-cover opacity-60" />
@@ -240,8 +348,13 @@ export default function EditeurProjet() {
       <aside className={`order-3 space-y-6 overflow-y-auto bg-white p-5 lg:block lg:min-h-0 lg:border-l lg:border-ligne ${onglet === 'selection' ? '' : 'hidden'}`}>
         <SelectionPanel
           projet={projet}
-          onRetirerTravaux={onToggleTravaux}
-          onRetirerMeuble={(mid) => maj((p) => ({ ...p, meublesSelectionnes: p.meublesSelectionnes.filter((m) => m.id !== mid) }))}
+          aPhoto={!!projet.photoOriginale}
+          cible={cible}
+          onRetirerTravaux={onRetirer('travaux')}
+          onRetirerMeuble={onRetirer('meuble')}
+          onZone={onZone}
+          onPlacer={(kind, key) => armer({ kind, key })}
+          onDupliquer={onDupliquer}
           onExportPdf={() => exporterPdf(projet)}
           onExportJpg={jpg}
           onPartager={partager}

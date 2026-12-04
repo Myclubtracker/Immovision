@@ -2,7 +2,7 @@
 import { SUGGESTIONS_PROMPT } from '@/lib/config';
 
 // Résumé de la sélection + prompt libre + bouton Générer
-export default function PromptBar({ projet, prompt, setPrompt, onGenerer, enCours, peutGenerer }) {
+export default function PromptBar({ projet, prompt, setPrompt, onGenerer, enCours, peutGenerer, versionBase = null, depuisVersion = false, setDepuisVersion }) {
   return (
     <div className="space-y-3">
       <p className="label">
@@ -22,6 +22,18 @@ export default function PromptBar({ projet, prompt, setPrompt, onGenerer, enCour
           <button key={s} onClick={() => setPrompt(s)} className="pill text-left whitespace-normal">{s}</button>
         ))}
       </div>
+
+      {versionBase && (
+        <label className="flex cursor-pointer items-start gap-2 text-xs text-anthracite">
+          <input
+            type="checkbox"
+            checked={depuisVersion}
+            onChange={(e) => setDepuisVersion?.(e.target.checked)}
+            className="mt-0.5 accent-[#B9975B]"
+          />
+          <span>Partir de la version affichée ({versionBase}) au lieu de la photo d’origine — utile pour enchaîner (fenêtres, puis meubles…)</span>
+        </label>
+      )}
 
       <button
         onClick={onGenerer}
