@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { useParams, useRouter } from 'next/navigation';
 import EditorPanel, { ONGLETS } from '@/components/EditorPanel';
 import CompareSlider from '@/components/CompareSlider';
-import BudgetPanel from '@/components/BudgetPanel';
+import SelectionPanel from '@/components/SelectionPanel';
 import PromptBar from '@/components/PromptBar';
 import UploadDropzone from '@/components/UploadDropzone';
 import { ajouterTravaux, PIECES, UPLOAD } from '@/lib/config';
@@ -15,7 +15,7 @@ import { compresser } from '@/lib/image';
 import { envoyerPhotoOriginale } from '@/lib/supabase';
 import { exporterJpg, exporterPdf, versionActive } from '@/lib/exportPdf';
 
-// Éditeur : gauche (onglets) / centre (avant-après) / droite (budget + génération)
+// Éditeur : gauche (onglets) / centre (avant-après) / droite (sélection + génération)
 export default function EditeurProjet() {
   const { id } = useParams();
   const router = useRouter();
@@ -162,8 +162,6 @@ export default function EditeurProjet() {
       projet={projet}
       prompt={prompt}
       setPrompt={setPrompt}
-      onRetirerTravaux={onToggleTravaux}
-      onRetirerMeuble={(mid) => maj((p) => ({ ...p, meublesSelectionnes: p.meublesSelectionnes.filter((m) => m.id !== mid) }))}
       onGenerer={generer}
       enCours={enCours}
       peutGenerer={aDesChangements(params)}
@@ -225,9 +223,9 @@ export default function EditeurProjet() {
       </section>
 
       {/* GAUCHE */}
-      <aside className={`order-2 border-ligne lg:order-1 lg:block lg:min-h-0 lg:overflow-hidden lg:border-r ${onglet === 'budget' ? 'hidden' : ''}`}>
+      <aside className={`order-2 border-ligne lg:order-1 lg:block lg:min-h-0 lg:overflow-hidden lg:border-r ${onglet === 'selection' ? 'hidden' : ''}`}>
         <EditorPanel
-          onglet={onglet === 'budget' ? 'photo' : onglet}
+          onglet={onglet === 'selection' ? 'photo' : onglet}
           setOnglet={setOnglet}
           projet={projet}
           onFile={onFile}
@@ -239,12 +237,11 @@ export default function EditeurProjet() {
       </aside>
 
       {/* DROITE */}
-      <aside className={`order-3 space-y-6 overflow-y-auto bg-white p-5 lg:block lg:min-h-0 lg:border-l lg:border-ligne ${onglet === 'budget' ? '' : 'hidden'}`}>
-        <BudgetPanel
+      <aside className={`order-3 space-y-6 overflow-y-auto bg-white p-5 lg:block lg:min-h-0 lg:border-l lg:border-ligne ${onglet === 'selection' ? '' : 'hidden'}`}>
+        <SelectionPanel
           projet={projet}
-          onQteTravaux={(tid, qte) => maj((p) => ({ ...p, modifications: p.modifications.map((m) => (m.id === tid ? { ...m, qte } : m)) }))}
-          onQteMeuble={(mid, qte) => maj((p) => ({ ...p, meublesSelectionnes: p.meublesSelectionnes.map((m) => (m.id === mid ? { ...m, qte } : m)) }))}
-          onMarge={(margePct) => maj((p) => ({ ...p, budget: { ...p.budget, margePct } }))}
+          onRetirerTravaux={onToggleTravaux}
+          onRetirerMeuble={(mid) => maj((p) => ({ ...p, meublesSelectionnes: p.meublesSelectionnes.filter((m) => m.id !== mid) }))}
           onExportPdf={() => exporterPdf(projet)}
           onExportJpg={jpg}
           onPartager={partager}
@@ -254,7 +251,7 @@ export default function EditeurProjet() {
 
       {/* Onglets bas (mobile) */}
       <nav className="no-print fixed inset-x-0 bottom-0 z-30 flex border-t border-ligne bg-white lg:hidden">
-        {[...ONGLETS, { id: 'budget', label: 'Budget' }].map((o) => (
+        {[...ONGLETS, { id: 'selection', label: 'Sélection' }].map((o) => (
           <button
             key={o.id}
             onClick={() => setOnglet(o.id)}

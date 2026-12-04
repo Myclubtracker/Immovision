@@ -1,9 +1,8 @@
 'use client';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import { listerProjets, supprimerProjet } from '@/lib/storage';
-import { calculerBudget, formatPrix, PIECES, UPLOAD } from '@/lib/config';
-import { totalMeubles } from '@/lib/catalog';
+import { listerProjets, nouveauProjet, sauverProjet, supprimerProjet } from '@/lib/storage';
+import { PIECES, UPLOAD } from '@/lib/config';
 import { versionActive } from '@/lib/exportPdf';
 
 // Accueil : Mes projets (miniature avant / après)
@@ -13,6 +12,75 @@ export default function Accueil() {
   useEffect(() => {
     listerProjets().then(setProjets);
   }, []);
+
+  const [message, setMessage] = useState('');
+  const [occupe, setOccupe] = useState(false);
+  const fichier = useRef(null);
+
+  const flash = (txt) => {
+    setMessage(txt);
+    setTimeout(() => setMessage(''), 4000);
+  };
+
+  // Sauvegarde : télécharge un fichier .json avec tous les projets et leurs images
+  const sauvegarder = async () => {
+    setOccupe(true);
+    try {
+      const tous = await listerProjets();
+      const complets = [];
+      for (const p of tous) {
+        complets.push({
+          ...p,
+          photoOriginale: await enDataUrl(p.photoOriginale),
+          versionsIA: await Promise.all((p.versionsIA || []).map(async (v) => ({ ...v, url: await enDataUrl(v.url) }))),
+        });
+      }
+      const contenu = JSON.stringify({ app: 'ImmoVision', format: 1, date: new Date().toISOString(), projets: complets });
+      const url = URL.createObjectURL(new Blob([contenu], { type: 'application/json' }));
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `immovision-sauvegarde-${new Date().toISOString().slice(0, 10)}.json`;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 10000);
+      flash(`${complets.length} projet${complets.length > 1 ? 's' : ''} sauvegardé${complets.length > 1 ? 's' : ''}.`);
+    } catch {
+      flash('Sauvegarde impossible.');
+    } finally {
+      setOccupe(false);
+    }
+  };
+
+  // Restauration : relit un fichier de sauvegarde (les projets de même nom de code sont remplacés)
+  const restaurer = async (f) => {
+    if (!f) return;
+    setOccupe(true);
+    try {
+      const data = JSON.parse(await f.text());
+      const liste = Array.isArray(data) ? data : data?.projets;
+      if (!Array.isArray(liste)) throw new Error('format');
+      let n = 0;
+      for (const brut of liste) {
+        if (!brut || typeof brut.id !== 'string') continue;
+        const base = nouveauProjet();
+        const p = {
+          ...base,
+          ...brut,
+          modifications: Array.isArray(brut.modifications) ? brut.modifications : [],
+          meublesSelectionnes: Array.isArray(brut.meublesSelectionnes) ? brut.meublesSelectionnes : [],
+          versionsIA: Array.isArray(brut.versionsIA) ? brut.versionsIA : [],
+        };
+        if (await sauverProjet(p)) n++;
+      }
+      setProjets(await listerProjets());
+      flash(n ? `${n} projet${n > 1 ? 's' : ''} restauré${n > 1 ? 's' : ''}.` : 'Aucun projet trouvé dans ce fichier.');
+    } catch {
+      flash('Fichier illisible : choisissez un fichier de sauvegarde ImmoVision (.json).');
+    } finally {
+      setOccupe(false);
+    }
+  };
 
   // Suppression avec confirmation intégrée (pas de fenêtre du navigateur)
   const supprimer = async (id) => {
@@ -28,7 +96,20 @@ export default function Accueil() {
           <p className="label">Visualisation avant / après</p>
           <h1 className="titre mt-1 text-4xl lg:text-5xl">Mes projets</h1>
         </div>
-        <Link href="/projet/nouveau" className="btn-noir">Nouveau projet</Link>
+        <div className="flex flex-wrap gap-2">
+          <button onClick={sauvegarder} disabled={occupe || !projets?.length} className="btn-ligne disabled:opacity-40">
+            {occupe ? 'Patientez…' : 'Sauvegarder mes projets'}
+          </button>
+          <button onClick={() => fichier.current?.click()} disabled={occupe} className="btn-ligne disabled:opacity-40">Restaurer</button>
+          <input
+            ref={fichier}
+            type="file"
+            accept=".json,application/json"
+            className="hidden"
+            onChange={(e) => { restaurer(e.target.files?.[0]); e.target.value = ''; }}
+          />
+          <Link href="/projet/nouveau" className="btn-noir">Nouveau projet</Link>
+        </div>
       </div>
 
       {projets && projets.length === 0 && (
@@ -42,7 +123,6 @@ export default function Accueil() {
       <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {projets?.map((p) => {
           const apres = versionActive(p)?.url;
-          const total = calculerBudget({ modifications: p.modifications, totalMeubles: totalMeubles(p.meublesSelectionnes), margePct: p.budget?.margePct }).total;
           return (
             <article key={p.id} className="carte relative overflow-hidden">
               {/* Croix de suppression rapide */}
@@ -65,7 +145,7 @@ export default function Accueil() {
                     {PIECES.find((x) => x.id === p.typePiece)?.label} · {new Date(p.date).toLocaleDateString('fr-BE')} · {p.versionsIA.length} version{p.versionsIA.length > 1 ? 's' : ''}
                   </p>
                 </div>
-                <p className="shrink-0 font-semibold text-or">{formatPrix(total)}</p>
+                <p className="shrink-0 text-xs text-doux">{p.modifications.length} fin. · {p.meublesSelectionnes.length} meub.</p>
               </div>
               <div className="flex gap-2 border-t border-ligne px-4 py-3">
                 {aConfirmer === p.id ? (
@@ -82,8 +162,32 @@ export default function Accueil() {
           );
         })}
       </div>
+
+      {message && (
+        <div className="fixed bottom-6 left-1/2 z-50 -translate-x-1/2 rounded-bouton bg-noir px-4 py-2.5 text-sm text-white shadow-douce">
+          {message}
+        </div>
+      )}
     </div>
   );
+}
+
+// Convertit une image distante en données intégrées (pour une sauvegarde complète)
+async function enDataUrl(url) {
+  if (!url || url.startsWith('data:')) return url;
+  try {
+    const r = await fetch(url);
+    if (!r.ok) return url;
+    const blob = await r.blob();
+    return await new Promise((ok) => {
+      const lecteur = new FileReader();
+      lecteur.onload = () => ok(lecteur.result);
+      lecteur.onerror = () => ok(url);
+      lecteur.readAsDataURL(blob);
+    });
+  } catch {
+    return url; // garde le lien si l'image n'est pas téléchargeable
+  }
 }
 
 function Mini({ src, badge }) {

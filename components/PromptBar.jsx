@@ -1,31 +1,13 @@
 'use client';
-import { SUGGESTIONS_PROMPT, getTravauxOption } from '@/lib/config';
-import { getProduit } from '@/lib/catalog';
+import { SUGGESTIONS_PROMPT } from '@/lib/config';
 
-// Modifications en cours + prompt libre + bouton Générer
-export default function PromptBar({ projet, prompt, setPrompt, onRetirerTravaux, onRetirerMeuble, onGenerer, enCours, peutGenerer }) {
-  const items = [
-    ...projet.modifications.map((m) => ({ cle: m.id, label: getTravauxOption(m.id)?.label, onX: () => onRetirerTravaux(m.id) })),
-    ...projet.meublesSelectionnes.map((m) => ({ cle: m.id, label: getProduit(m.id)?.nom, onX: () => onRetirerMeuble(m.id) })),
-  ].filter((i) => i.label);
-
+// Résumé de la sélection + prompt libre + bouton Générer
+export default function PromptBar({ projet, prompt, setPrompt, onGenerer, enCours, peutGenerer }) {
   return (
     <div className="space-y-3">
-      <div>
-        <p className="label mb-2">Modifications en cours</p>
-        {items.length ? (
-          <ul className="flex flex-wrap gap-1.5">
-            {items.map((i) => (
-              <li key={i.cle} className="flex items-center gap-1 rounded-full border border-champagne bg-creme py-1 pl-3 pr-1 text-xs">
-                {i.label}
-                <button onClick={i.onX} aria-label={`Retirer ${i.label}`} className="flex h-5 w-5 items-center justify-center rounded-full text-doux hover:bg-lin hover:text-noir">×</button>
-              </li>
-            ))}
-          </ul>
-        ) : (
-          <p className="text-xs text-doux">Aucune. Choisissez des travaux, des meubles ou décrivez la transformation.</p>
-        )}
-      </div>
+      <p className="label">
+        {projet.modifications.length} finition{projet.modifications.length > 1 ? 's' : ''} · {projet.meublesSelectionnes.length} meuble{projet.meublesSelectionnes.length > 1 ? 's' : ''} sélectionné{projet.meublesSelectionnes.length > 1 ? 's' : ''}
+      </p>
 
       <textarea
         value={prompt}

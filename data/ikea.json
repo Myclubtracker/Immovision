@@ -2,313 +2,554 @@
   {
     "id": "IKEA-001",
     "marque": "IKEA",
-    "nom": "Canapé KLIPPAN 2 places",
+    "nom": "KLIPPAN Canapé 2 places, Vissle gris",
     "categorie": "canapé",
     "piece": [
       "salon"
     ],
-    "prix": 399,
     "dimensions": "180x88x66 cm",
     "couleurs": [
-      "gris",
-      "beige",
-      "bleu"
+      "gris"
     ],
     "style": [
       "scandinave",
-      "moderne",
-      "familial"
+      "moderne"
     ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/klippan-canape-2-places-vissle-gris-00241536.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/klippan-canape-2-places-vissle-gris-00241536/",
+    "image_url": "https://www.ikea.com/be/en/images/products/klippan-2-seat-sofa-vissle-grey__1576907_pe1032801_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/klippan-canape-2-places-vissle-gris-s79010614/",
     "en_stock": true
   },
   {
     "id": "IKEA-002",
     "marque": "IKEA",
-    "nom": "Canapé SÖDERHAMN 3 places",
+    "nom": "SÖDERHAMN Module 3 places, Gunnared beige",
     "categorie": "canapé",
     "piece": [
       "salon"
     ],
-    "prix": 899,
-    "dimensions": "207x99x83 cm",
+    "dimensions": "198x99x83 cm",
     "couleurs": [
-      "gris",
-      "beige",
-      "vert"
+      "beige"
     ],
     "style": [
       "moderne",
       "scandinave"
     ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/soederhamn-canape-3-places-vissle-gris-104.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/soederhamn-canape-3-places-vissle-gris-104/",
+    "image_url": "https://www.ikea.com/be/fr/images/products/soederhamn-module-3-places-gunnared-beige__1576981_pe1032867_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/soederhamn-module-3-places-gunnared-beige-s39305415/",
     "en_stock": true
   },
   {
     "id": "IKEA-003",
     "marque": "IKEA",
-    "nom": "Canapé d'angle VIMLE",
+    "nom": "VIMLE Canapé 4 places + méridienne, Gunnared beige",
     "categorie": "canapé",
     "piece": [
       "salon"
     ],
-    "prix": 1299,
-    "dimensions": "235x98x83 cm",
+    "dimensions": "",
     "couleurs": [
-      "gris",
       "beige"
-    ],
-    "style": [
-      "moderne",
-      "familial",
-      "luxe"
-    ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/vimle-canape-angle-hallarp-gris-394.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/vimle-canape-angle-hallarp-gris-394/",
-    "en_stock": true
-  },
-  {
-    "id": "IKEA-004",
-    "marque": "IKEA",
-    "nom": "Canapé-lit FRIHETEN",
-    "categorie": "canapé",
-    "piece": [
-      "salon",
-      "chambre"
-    ],
-    "prix": 799,
-    "dimensions": "200x88x84 cm",
-    "couleurs": [
-      "gris",
-      "noir"
     ],
     "style": [
       "moderne",
       "familial"
     ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/friheten-canape-lit-skiftebo-gris-fonce-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/friheten-canape-lit-skiftebo-gris-fonce-001/",
+    "image_url": "https://www.ikea.com/be/fr/images/products/vimle-canape-4-places-meridienne-gunnared-beige__0514363_pe639433_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/vimle-canape-4-places-meridienne-gunnared-beige-s89399483/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-004",
+    "marque": "IKEA",
+    "nom": "FRIHETEN Canapé convertible d'angle + rangement, Skiftebo gris foncé",
+    "categorie": "canapé",
+    "piece": [
+      "salon",
+      "chambre"
+    ],
+    "dimensions": "230x151x86 cm",
+    "couleurs": [
+      "gris"
+    ],
+    "style": [
+      "moderne",
+      "familial"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/friheten-canape-convertible-angle-rangement-skiftebo-gris-fonce__0175610_pe328883_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/friheten-canape-convertible-angle-rangement-skiftebo-gris-fonce-s39216754/",
     "en_stock": true
   },
   {
     "id": "IKEA-005",
     "marque": "IKEA",
-    "nom": "Fauteuil POÄNG",
+    "nom": "EKTORP Canapé 3 places, Kilanda beige clair",
+    "categorie": "canapé",
+    "piece": [
+      "salon"
+    ],
+    "dimensions": "",
+    "couleurs": [
+      "beige"
+    ],
+    "style": [
+      "familial",
+      "scandinave"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/ektorp-canape-3-places-kilanda-beige-clair__1577723_pe1033470_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/ektorp-canape-3-places-kilanda-beige-clair-s69509010/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-006",
+    "marque": "IKEA",
+    "nom": "KIVIK Canapé 3 places, Tibbleby beige/gris",
+    "categorie": "canapé",
+    "piece": [
+      "salon"
+    ],
+    "dimensions": "",
+    "couleurs": [
+      "beige"
+    ],
+    "style": [
+      "moderne",
+      "familial"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/kivik-canape-3-places-tibbleby-beige-gris__1577303_pe1033081_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/kivik-canape-3-places-tibbleby-beige-gris-s49440597/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-007",
+    "marque": "IKEA",
+    "nom": "GLOSTAD Canapé 2 places, Knisa gris foncé",
+    "categorie": "canapé",
+    "piece": [
+      "salon"
+    ],
+    "dimensions": "",
+    "couleurs": [
+      "gris"
+    ],
+    "style": [
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/glostad-canape-2-places-knisa-gris-fonce__1577178_pe1033002_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/glostad-canape-2-places-knisa-gris-fonce-50489012/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-008",
+    "marque": "IKEA",
+    "nom": "VALNÄS Canapé 2 places, Alhamn bleu gris foncé",
+    "categorie": "canapé",
+    "piece": [
+      "salon"
+    ],
+    "dimensions": "",
+    "couleurs": [
+      "bleu"
+    ],
+    "style": [
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/valnaes-canape-2-places-alhamn-bleu-gris-fonce__1489763_pe1003959_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/valnaes-canape-2-places-alhamn-bleu-gris-fonce-s49615323/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-009",
+    "marque": "IKEA",
+    "nom": "POÄNG Fauteuil, plaqué bouleau/Knisa beige clair",
     "categorie": "fauteuil",
     "piece": [
       "salon",
       "chambre",
       "bureau"
     ],
-    "prix": 129,
     "dimensions": "68x82x100 cm",
     "couleurs": [
-      "chêne",
-      "noir",
       "beige"
     ],
     "style": [
       "scandinave",
       "moderne"
     ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/poang-fauteuil-plaque-chene-blanchi-knisa-beige-clair-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/poang-fauteuil-plaque-chene-blanchi-knisa-beige-clair-001/",
-    "en_stock": true
-  },
-  {
-    "id": "IKEA-006",
-    "marque": "IKEA",
-    "nom": "Fauteuil STRANDMON",
-    "categorie": "fauteuil",
-    "piece": [
-      "salon",
-      "chambre"
-    ],
-    "prix": 249,
-    "dimensions": "82x96x101 cm",
-    "couleurs": [
-      "vert",
-      "beige",
-      "gris"
-    ],
-    "style": [
-      "scandinave",
-      "luxe"
-    ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/strandmon-fauteuil-djuparp-vert-fonce-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/strandmon-fauteuil-djuparp-vert-fonce-001/",
-    "en_stock": true
-  },
-  {
-    "id": "IKEA-007",
-    "marque": "IKEA",
-    "nom": "Table basse LACK",
-    "categorie": "table basse",
-    "piece": [
-      "salon"
-    ],
-    "prix": 19.99,
-    "dimensions": "55x55x45 cm",
-    "couleurs": [
-      "blanc",
-      "noir",
-      "chêne"
-    ],
-    "style": [
-      "moderne",
-      "scandinave"
-    ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/lack-table-basse-blanc-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/lack-table-basse-blanc-001/",
-    "en_stock": true
-  },
-  {
-    "id": "IKEA-008",
-    "marque": "IKEA",
-    "nom": "Table basse STOCKHOLM",
-    "categorie": "table basse",
-    "piece": [
-      "salon"
-    ],
-    "prix": 249,
-    "dimensions": "180x59x40 cm",
-    "couleurs": [
-      "noyer"
-    ],
-    "style": [
-      "luxe",
-      "moderne",
-      "scandinave"
-    ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/stockholm-table-basse-plaque-noyer-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/stockholm-table-basse-plaque-noyer-001/",
-    "en_stock": true
-  },
-  {
-    "id": "IKEA-009",
-    "marque": "IKEA",
-    "nom": "Table à manger MELLTORP",
-    "categorie": "table à manger",
-    "piece": [
-      "salle à manger",
-      "cuisine"
-    ],
-    "prix": 69,
-    "dimensions": "125x75x74 cm",
-    "couleurs": [
-      "blanc",
-      "noir"
-    ],
-    "style": [
-      "moderne",
-      "scandinave"
-    ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/melltorp-table-blanc-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/melltorp-table-blanc-001/",
+    "image_url": "https://www.ikea.com/be/fr/images/products/poaeng-fauteuil-plaque-bouleau-knisa-beige-clair__0571500_pe666933_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/poaeng-fauteuil-plaque-bouleau-knisa-beige-clair-s39240787/",
     "en_stock": true
   },
   {
     "id": "IKEA-010",
     "marque": "IKEA",
-    "nom": "Table à manger INGATORP extensible",
-    "categorie": "table à manger",
+    "nom": "STRANDMON Fauteuil à oreilles, Talliden beige/brun",
+    "categorie": "fauteuil",
     "piece": [
-      "salle à manger"
+      "salon",
+      "chambre"
     ],
-    "prix": 399,
-    "dimensions": "155-215x87x74 cm",
+    "dimensions": "",
     "couleurs": [
-      "blanc",
-      "noir"
+      "beige"
     ],
     "style": [
       "scandinave",
-      "familial"
+      "luxe"
     ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/ingatorp-table-extensible-blanc-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/ingatorp-table-extensible-blanc-001/",
+    "image_url": "https://www.ikea.com/be/fr/images/products/strandmon-fauteuil-a-oreilles-talliden-beige-brun__1543840_pe1018955_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/strandmon-fauteuil-a-oreilles-talliden-beige-brun-80628945/",
     "en_stock": true
   },
   {
     "id": "IKEA-011",
     "marque": "IKEA",
-    "nom": "Chaise ADDE",
-    "categorie": "chaise",
+    "nom": "EKENÄSET Fauteuil, motif noyer/Kilanda beige clair",
+    "categorie": "fauteuil",
     "piece": [
-      "salle à manger",
-      "bureau",
-      "cuisine"
+      "salon"
     ],
-    "prix": 12,
-    "dimensions": "47x49x79 cm",
+    "dimensions": "",
     "couleurs": [
-      "blanc",
-      "noir",
-      "rouge"
+      "beige"
     ],
     "style": [
+      "scandinave",
       "moderne"
     ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/adde-chaise-blanc-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/adde-chaise-blanc-001/",
+    "image_url": "https://www.ikea.com/be/fr/images/products/ekenaeset-fauteuil-motif-noyer-kilanda-beige-clair__1489632_pe1003904_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/ekenaeset-fauteuil-motif-noyer-kilanda-beige-clair-80624344/",
     "en_stock": true
   },
   {
     "id": "IKEA-012",
     "marque": "IKEA",
-    "nom": "Chaise LACKO / TARVA",
-    "categorie": "chaise",
+    "nom": "OSKARSHAMN Fauteuil à oreilles, Tibbleby beige/gris",
+    "categorie": "fauteuil",
     "piece": [
-      "salle à manger"
+      "salon",
+      "chambre"
     ],
-    "prix": 39,
-    "dimensions": "45x49x90 cm",
+    "dimensions": "",
     "couleurs": [
-      "chêne",
-      "blanc"
+      "beige"
     ],
     "style": [
-      "scandinave"
+      "moderne"
     ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/tarva-chaise-pin-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/tarva-chaise-pin-001/",
+    "image_url": "https://www.ikea.com/be/fr/images/products/oskarshamn-fauteuil-a-oreilles-tibbleby-beige-gris__1118157_pe872954_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/oskarshamn-fauteuil-a-oreilles-tibbleby-beige-gris-20523611/",
     "en_stock": true
   },
   {
     "id": "IKEA-013",
     "marque": "IKEA",
-    "nom": "Lit MALM 160x200",
-    "categorie": "lit",
+    "nom": "LACK Table basse, brun noir",
+    "categorie": "table basse",
     "piece": [
-      "chambre"
+      "salon"
     ],
-    "prix": 299,
-    "dimensions": "209x172x100 cm",
+    "dimensions": "90x55 cm",
     "couleurs": [
-      "blanc",
-      "chêne",
       "noir"
     ],
     "style": [
       "moderne",
       "scandinave"
     ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/malm-cadre-lit-blanc-160x200-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/malm-cadre-lit-blanc-160x200-001/",
+    "image_url": "https://www.ikea.com/be/fr/images/products/lack-table-basse-brun-noir__57540_pe163122_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/lack-table-basse-brun-noir-40104294/",
     "en_stock": true
   },
   {
     "id": "IKEA-014",
     "marque": "IKEA",
-    "nom": "Lit TARVA 160x200",
+    "nom": "STOCKHOLM Table basse, plaqué noyer",
+    "categorie": "table basse",
+    "piece": [
+      "salon"
+    ],
+    "dimensions": "180x59 cm",
+    "couleurs": [
+      "noyer"
+    ],
+    "style": [
+      "luxe",
+      "scandinave"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/stockholm-table-basse-plaque-noyer__0181245_pe332924_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/stockholm-table-basse-plaque-noyer-70239710/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-015",
+    "marque": "IKEA",
+    "nom": "TARSELE Table basse, plaqué chêne/noir",
+    "categorie": "table basse",
+    "piece": [
+      "salon"
+    ],
+    "dimensions": "114x72 cm",
+    "couleurs": [
+      "chêne"
+    ],
+    "style": [
+      "moderne",
+      "industriel"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/tarsele-table-basse-plaque-chene-noir__1298384_pe936223_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/tarsele-table-basse-plaque-chene-noir-70587605/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-016",
+    "marque": "IKEA",
+    "nom": "FRÖTORP Table basse, anthracite marbré/verre noir",
+    "categorie": "table basse",
+    "piece": [
+      "salon"
+    ],
+    "dimensions": "Ø88 cm",
+    "couleurs": [
+      "noir"
+    ],
+    "style": [
+      "luxe",
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/froetorp-table-basse-anthracite-marbre-noir-verre__1022505_pe832773_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/froetorp-table-basse-anthracite-marbre-noir-verre-70497582/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-017",
+    "marque": "IKEA",
+    "nom": "MÖRBYLÅNGA Table, plaqué chêne teinté brun",
+    "categorie": "table à manger",
+    "piece": [
+      "salle à manger"
+    ],
+    "dimensions": "220x100 cm",
+    "couleurs": [
+      "chêne"
+    ],
+    "style": [
+      "scandinave",
+      "luxe"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/moerbylanga-table-plaque-chene-teinte-brun__0737110_pe740888_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/moerbylanga-table-plaque-chene-teinte-brun-20293766/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-018",
+    "marque": "IKEA",
+    "nom": "TARSELE Table extensible, plaqué chêne/noir",
+    "categorie": "table à manger",
+    "piece": [
+      "salle à manger"
+    ],
+    "dimensions": "210/268x90 cm",
+    "couleurs": [
+      "chêne"
+    ],
+    "style": [
+      "moderne",
+      "familial"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/tarsele-table-extensible-plaque-chene-noir__1182022_pe896914_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/tarsele-table-extensible-plaque-chene-noir-80562911/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-019",
+    "marque": "IKEA",
+    "nom": "ÅLHULT Table extensible, noir/brun",
+    "categorie": "table à manger",
+    "piece": [
+      "salle à manger",
+      "cuisine"
+    ],
+    "dimensions": "170/220x80 cm",
+    "couleurs": [
+      "noir"
+    ],
+    "style": [
+      "moderne",
+      "industriel"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/alhult-table-extensible-noir-brun__1403280_pe969287_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/alhult-table-extensible-noir-brun-50600783/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-020",
+    "marque": "IKEA",
+    "nom": "TJÄRKIL Table extensible, noir/plaqué noyer",
+    "categorie": "table à manger",
+    "piece": [
+      "salle à manger"
+    ],
+    "dimensions": "180/235/290x100 cm",
+    "couleurs": [
+      "noyer"
+    ],
+    "style": [
+      "luxe",
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/tjaerkil-table-extensible-noir-plaque-noyer__1524093_pe1013907_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/tjaerkil-table-extensible-noir-plaque-noyer-70630454/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-021",
+    "marque": "IKEA",
+    "nom": "KRYLBO Chaise, Tonerud beige foncé",
+    "categorie": "chaise",
+    "piece": [
+      "salle à manger"
+    ],
+    "dimensions": "",
+    "couleurs": [
+      "beige"
+    ],
+    "style": [
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/krylbo-chaise-tonerud-beige-fonce__1208495_pe908606_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/krylbo-chaise-tonerud-beige-fonce-60566745/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-022",
+    "marque": "IKEA",
+    "nom": "PINNTORP Chaise, teinté noir/pin",
+    "categorie": "chaise",
+    "piece": [
+      "salle à manger",
+      "cuisine"
+    ],
+    "dimensions": "",
+    "couleurs": [
+      "noir"
+    ],
+    "style": [
+      "scandinave"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/pinntorp-chaise-teinte-noir-pin__1508781_pe1009582_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/pinntorp-chaise-teinte-noir-pin-00635167/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-023",
+    "marque": "IKEA",
+    "nom": "SKOGSTA Chaise, acacia",
+    "categorie": "chaise",
+    "piece": [
+      "salle à manger"
+    ],
+    "dimensions": "",
+    "couleurs": [
+      "bois"
+    ],
+    "style": [
+      "scandinave",
+      "bohème"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/skogsta-chaise-acacia__1542800_pe1018531_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/skogsta-chaise-acacia-70544866/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-024",
+    "marque": "IKEA",
+    "nom": "TOSSBERG Chaise, métal noir/Gunnared gris foncé",
+    "categorie": "chaise",
+    "piece": [
+      "salle à manger",
+      "bureau"
+    ],
+    "dimensions": "",
+    "couleurs": [
+      "gris"
+    ],
+    "style": [
+      "moderne",
+      "industriel"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/tossberg-chaise-metal-noir-gunnared-gris-fonce__1360003_pe954328_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/tossberg-chaise-metal-noir-gunnared-gris-fonce-10582644/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-025",
+    "marque": "IKEA",
+    "nom": "MALM Cadre lit coffre, blanc, 160x200",
     "categorie": "lit",
     "piece": [
       "chambre"
     ],
-    "prix": 199,
-    "dimensions": "211x170x88 cm",
+    "dimensions": "160x200 cm",
+    "couleurs": [
+      "blanc"
+    ],
+    "style": [
+      "moderne",
+      "scandinave"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/malm-cadre-lit-coffre-blanc__0749127_pe745496_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/malm-cadre-lit-coffre-blanc-20404806/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-026",
+    "marque": "IKEA",
+    "nom": "SLATTUM Cadre de lit matelassé, Vissle gris foncé",
+    "categorie": "lit",
+    "piece": [
+      "chambre"
+    ],
+    "dimensions": "140x200 cm",
+    "couleurs": [
+      "gris"
+    ],
+    "style": [
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/slattum-cadre-de-lit-matelasse-vissle-gris-fonce__1259335_pe926650_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/slattum-cadre-de-lit-matelasse-vissle-gris-fonce-00571245/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-027",
+    "marque": "IKEA",
+    "nom": "IDANÄS Lit avec rangement matelassé, Naggen beige",
+    "categorie": "lit",
+    "piece": [
+      "chambre"
+    ],
+    "dimensions": "180x200 cm",
+    "couleurs": [
+      "beige"
+    ],
+    "style": [
+      "luxe",
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/idanaes-lit-avec-rangement-matelasse-naggen-beige__1322819_pe942273_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/idanaes-lit-avec-rangement-matelasse-naggen-beige-80588096/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-028",
+    "marque": "IKEA",
+    "nom": "NEIDEN Cadre de lit, pin",
+    "categorie": "lit",
+    "piece": [
+      "chambre"
+    ],
+    "dimensions": "140x200 cm",
     "couleurs": [
       "pin"
     ],
@@ -316,377 +557,475 @@
       "scandinave",
       "bohème"
     ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/tarva-cadre-lit-pin-160x200-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/tarva-cadre-lit-pin-160x200-001/",
-    "en_stock": true
-  },
-  {
-    "id": "IKEA-015",
-    "marque": "IKEA",
-    "nom": "Armoire PAX 200",
-    "categorie": "armoire",
-    "piece": [
-      "chambre"
-    ],
-    "prix": 450,
-    "dimensions": "200x58x236 cm",
-    "couleurs": [
-      "blanc",
-      "chêne",
-      "gris"
-    ],
-    "style": [
-      "moderne",
-      "familial"
-    ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/pax-armoire-blanc-200-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/pax-armoire-blanc-200-001/",
-    "en_stock": true
-  },
-  {
-    "id": "IKEA-016",
-    "marque": "IKEA",
-    "nom": "Commode MALM 6 tiroirs",
-    "categorie": "commode",
-    "piece": [
-      "chambre",
-      "salon"
-    ],
-    "prix": 149,
-    "dimensions": "160x48x78 cm",
-    "couleurs": [
-      "blanc",
-      "chêne",
-      "noir"
-    ],
-    "style": [
-      "moderne",
-      "scandinave"
-    ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/malm-commode-6-tiroirs-blanc-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/malm-commode-6-tiroirs-blanc-001/",
-    "en_stock": true
-  },
-  {
-    "id": "IKEA-017",
-    "marque": "IKEA",
-    "nom": "Meuble TV BESTÅ",
-    "categorie": "meuble TV",
-    "piece": [
-      "salon"
-    ],
-    "prix": 199,
-    "dimensions": "180x40x64 cm",
-    "couleurs": [
-      "blanc",
-      "noir",
-      "chêne"
-    ],
-    "style": [
-      "moderne",
-      "luxe"
-    ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/besta-meuble-tv-blanc-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/besta-meuble-tv-blanc-001/",
-    "en_stock": true
-  },
-  {
-    "id": "IKEA-018",
-    "marque": "IKEA",
-    "nom": "Bibliothèque KALLAX 4x4",
-    "categorie": "bibliothèque",
-    "piece": [
-      "salon",
-      "bureau"
-    ],
-    "prix": 119,
-    "dimensions": "147x147x39 cm",
-    "couleurs": [
-      "blanc",
-      "noir",
-      "chêne"
-    ],
-    "style": [
-      "moderne",
-      "scandinave"
-    ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/kallax-bibliotheque-blanc-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/kallax-bibliotheque-blanc-001/",
-    "en_stock": true
-  },
-  {
-    "id": "IKEA-019",
-    "marque": "IKEA",
-    "nom": "Bureau MICKE",
-    "categorie": "bureau",
-    "piece": [
-      "bureau",
-      "chambre"
-    ],
-    "prix": 99,
-    "dimensions": "105x50x75 cm",
-    "couleurs": [
-      "blanc",
-      "noir",
-      "chêne"
-    ],
-    "style": [
-      "moderne",
-      "scandinave"
-    ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/micke-bureau-blanc-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/micke-bureau-blanc-001/",
-    "en_stock": true
-  },
-  {
-    "id": "IKEA-020",
-    "marque": "IKEA",
-    "nom": "Bureau BEKANT",
-    "categorie": "bureau",
-    "piece": [
-      "bureau"
-    ],
-    "prix": 229,
-    "dimensions": "160x80x73 cm",
-    "couleurs": [
-      "blanc",
-      "gris"
-    ],
-    "style": [
-      "moderne"
-    ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/bekant-bureau-blanc-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/bekant-bureau-blanc-001/",
-    "en_stock": true
-  },
-  {
-    "id": "IKEA-021",
-    "marque": "IKEA",
-    "nom": "Lampe sur pied SKYMNINGEN / BÅGÅNÄS",
-    "categorie": "lampe",
-    "piece": [
-      "salon",
-      "chambre"
-    ],
-    "prix": 49,
-    "dimensions": "40x160 cm",
-    "couleurs": [
-      "noir",
-      "blanc"
-    ],
-    "style": [
-      "moderne",
-      "industriel"
-    ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/bagaanaes-lampadaire-noir-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/bagaanaes-lampadaire-noir-001/",
-    "en_stock": true
-  },
-  {
-    "id": "IKEA-022",
-    "marque": "IKEA",
-    "nom": "Suspension RINGSTA / SKYMNINGEN",
-    "categorie": "lampe",
-    "piece": [
-      "salon",
-      "salle à manger"
-    ],
-    "prix": 35,
-    "dimensions": "42x35 cm",
-    "couleurs": [
-      "blanc",
-      "beige"
-    ],
-    "style": [
-      "scandinave",
-      "bohème"
-    ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/ringsta-abat-jour-blanc-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/ringsta-abat-jour-blanc-001/",
-    "en_stock": true
-  },
-  {
-    "id": "IKEA-023",
-    "marque": "IKEA",
-    "nom": "Tapis STOENSE",
-    "categorie": "tapis",
-    "piece": [
-      "salon",
-      "chambre"
-    ],
-    "prix": 149,
-    "dimensions": "200x300 cm",
-    "couleurs": [
-      "gris",
-      "beige"
-    ],
-    "style": [
-      "scandinave",
-      "moderne"
-    ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/stoense-tapis-poils-ras-gris-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/stoense-tapis-poils-ras-gris-001/",
-    "en_stock": true
-  },
-  {
-    "id": "IKEA-024",
-    "marque": "IKEA",
-    "nom": "Tapis VINDUM",
-    "categorie": "tapis",
-    "piece": [
-      "salon"
-    ],
-    "prix": 299,
-    "dimensions": "200x300 cm",
-    "couleurs": [
-      "beige",
-      "gris"
-    ],
-    "style": [
-      "luxe",
-      "scandinave"
-    ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/vindum-tapis-poils-longs-beige-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/vindum-tapis-poils-longs-beige-001/",
-    "en_stock": true
-  },
-  {
-    "id": "IKEA-025",
-    "marque": "IKEA",
-    "nom": "Rideaux DYTÅG / MAJGULL",
-    "categorie": "rideaux",
-    "piece": [
-      "salon",
-      "chambre"
-    ],
-    "prix": 29,
-    "dimensions": "145x250 cm",
-    "couleurs": [
-      "gris",
-      "beige",
-      "blanc"
-    ],
-    "style": [
-      "moderne",
-      "scandinave"
-    ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/majgull-rideaux-occultants-gris-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/majgull-rideaux-occultants-gris-001/",
-    "en_stock": true
-  },
-  {
-    "id": "IKEA-026",
-    "marque": "IKEA",
-    "nom": "Cuisine METOD complète",
-    "categorie": "cuisine complète",
-    "piece": [
-      "cuisine"
-    ],
-    "prix": 2499,
-    "dimensions": "300x60x220 cm",
-    "couleurs": [
-      "blanc",
-      "chêne",
-      "gris"
-    ],
-    "style": [
-      "moderne",
-      "familial",
-      "luxe"
-    ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/metod-cuisine-blanc-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/metod-cuisine-blanc-001/",
-    "en_stock": true
-  },
-  {
-    "id": "IKEA-027",
-    "marque": "IKEA",
-    "nom": "Îlot central VADHOLMA",
-    "categorie": "îlot",
-    "piece": [
-      "cuisine"
-    ],
-    "prix": 599,
-    "dimensions": "126x79x90 cm",
-    "couleurs": [
-      "chêne",
-      "noir"
-    ],
-    "style": [
-      "industriel",
-      "moderne",
-      "luxe"
-    ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/vadholma-ilot-chene-noir-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/vadholma-ilot-chene-noir-001/",
-    "en_stock": true
-  },
-  {
-    "id": "IKEA-028",
-    "marque": "IKEA",
-    "nom": "Étagère LACK / BERGSHULT",
-    "categorie": "étagère",
-    "piece": [
-      "salon",
-      "bureau"
-    ],
-    "prix": 25,
-    "dimensions": "120x20 cm",
-    "couleurs": [
-      "blanc",
-      "chêne"
-    ],
-    "style": [
-      "scandinave",
-      "moderne"
-    ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/bergshult-etagere-blanc-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/bergshult-etagere-blanc-001/",
+    "image_url": "https://www.ikea.com/be/fr/images/products/neiden-cadre-de-lit-pin__0749131_pe745500_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/neiden-cadre-de-lit-pin-70395239/",
     "en_stock": true
   },
   {
     "id": "IKEA-029",
     "marque": "IKEA",
-    "nom": "Table de chevet HEMNES",
-    "categorie": "table de chevet",
+    "nom": "BRIMNES Armoire 3 portes, blanc",
+    "categorie": "armoire",
     "piece": [
       "chambre"
     ],
-    "prix": 79,
-    "dimensions": "46x35x70 cm",
+    "dimensions": "117x50x190 cm",
     "couleurs": [
-      "blanc",
-      "noir"
+      "blanc"
     ],
     "style": [
-      "scandinave",
+      "moderne",
       "familial"
     ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/hemnes-table-de-chevet-blanc-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/hemnes-table-de-chevet-blanc-001/",
+    "image_url": "https://www.ikea.com/be/fr/images/products/brimnes-armoire-3-portes-blanc__0176787_pe329567_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/brimnes-armoire-3-portes-blanc-40407922/",
     "en_stock": true
   },
   {
     "id": "IKEA-030",
     "marque": "IKEA",
-    "nom": "Canapé 3 places EKTORP",
-    "categorie": "canapé",
+    "nom": "ANKARUDDEN Commode 6 tiroirs, motif chêne",
+    "categorie": "commode",
+    "piece": [
+      "chambre",
+      "salon"
+    ],
+    "dimensions": "139x48x87 cm",
+    "couleurs": [
+      "chêne"
+    ],
+    "style": [
+      "moderne",
+      "scandinave"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/ankarudden-commode-6-tiroirs-avec-2-tiroirs-interieurs-motif-chene__1486742_pe1002561_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/ankarudden-commode-6-tiroirs-avec-2-tiroirs-interieurs-motif-chene-20627147/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-031",
+    "marque": "IKEA",
+    "nom": "STORKLINTA Commode 6 tiroirs, blanc",
+    "categorie": "commode",
+    "piece": [
+      "chambre"
+    ],
+    "dimensions": "140x50x75 cm",
+    "couleurs": [
+      "blanc"
+    ],
+    "style": [
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/storklinta-commode-6-tiroirs-blanc__1590235_pe1038874_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/storklinta-commode-6-tiroirs-blanc-70627550/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-032",
+    "marque": "IKEA",
+    "nom": "BESTÅ Banc TV avec portes, brun noir/plaqué chêne teinté",
+    "categorie": "meuble TV",
     "piece": [
       "salon"
     ],
-    "prix": 699,
-    "dimensions": "218x88x88 cm",
+    "dimensions": "180x42x38 cm",
     "couleurs": [
-      "beige",
-      "gris",
+      "noir"
+    ],
+    "style": [
+      "moderne",
+      "luxe"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/besta-banc-tv-avec-portes-brun-noir-hedeviken-teinte-brun-plaque-chene__1531465_pe1015646_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/besta-banc-tv-avec-portes-brun-noir-hedeviken-teinte-brun-plaque-chene-s39622908/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-033",
+    "marque": "IKEA",
+    "nom": "STOCKHOLM 2025 Banc TV à portes coulissantes, plaqué chêne",
+    "categorie": "meuble TV",
+    "piece": [
+      "salon"
+    ],
+    "dimensions": "179x42x56 cm",
+    "couleurs": [
+      "chêne"
+    ],
+    "style": [
+      "scandinave",
+      "luxe"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/stockholm-2025-banc-tv-portes-coulissantes-plaque-chene__1397700_pe967721_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/stockholm-2025-banc-tv-portes-coulissantes-plaque-chene-40586508/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-034",
+    "marque": "IKEA",
+    "nom": "RÅDMANSÖ Banc TV, brun motif noyer",
+    "categorie": "meuble TV",
+    "piece": [
+      "salon"
+    ],
+    "dimensions": "176x48x66 cm",
+    "couleurs": [
+      "noyer"
+    ],
+    "style": [
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/radmansoe-banc-tv-brun-motif-noyer__1417027_pe975802_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/radmansoe-banc-tv-brun-motif-noyer-40597818/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-035",
+    "marque": "IKEA",
+    "nom": "BILLY Bibliothèque, blanc",
+    "categorie": "bibliothèque",
+    "piece": [
+      "salon",
+      "bureau"
+    ],
+    "dimensions": "80x28x202 cm",
+    "couleurs": [
+      "blanc"
+    ],
+    "style": [
+      "moderne",
+      "scandinave"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/billy-bibliotheque-blanc__1590272_pe1038911_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/billy-bibliotheque-blanc-00263850/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-036",
+    "marque": "IKEA",
+    "nom": "HEMNES Bibliothèque, gris vert/teinté brun clair",
+    "categorie": "bibliothèque",
+    "piece": [
+      "salon",
+      "bureau"
+    ],
+    "dimensions": "90x197 cm",
+    "couleurs": [
+      "vert"
+    ],
+    "style": [
+      "familial",
+      "scandinave"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/hemnes-bibliotheque-gris-vert-teinte-brun-clair__1590305_pe1038944_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/hemnes-bibliotheque-gris-vert-teinte-brun-clair-40596159/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-037",
+    "marque": "IKEA",
+    "nom": "MICKE Bureau, blanc",
+    "categorie": "bureau",
+    "piece": [
+      "bureau",
+      "chambre"
+    ],
+    "dimensions": "105x50 cm",
+    "couleurs": [
+      "blanc"
+    ],
+    "style": [
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/micke-bureau-blanc__0736018_pe740345_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/micke-bureau-blanc-80213074/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-038",
+    "marque": "IKEA",
+    "nom": "MULLSJÖ Bureau, plaqué chêne",
+    "categorie": "bureau",
+    "piece": [
+      "bureau"
+    ],
+    "dimensions": "135x70 cm",
+    "couleurs": [
+      "chêne"
+    ],
+    "style": [
+      "scandinave",
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/mullsjoe-bureau-plaque-chene__1351177_pe951915_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/mullsjoe-bureau-plaque-chene-30553240/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-039",
+    "marque": "IKEA",
+    "nom": "BETESHÄST Bureau, bambou clair",
+    "categorie": "bureau",
+    "piece": [
+      "bureau",
+      "chambre"
+    ],
+    "dimensions": "120x60 cm",
+    "couleurs": [
+      "bois"
+    ],
+    "style": [
+      "bohème",
+      "scandinave"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/beteshaest-bureau-bambou-clair__1509002_pe1009636_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/beteshaest-bureau-bambou-clair-80619804/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-040",
+    "marque": "IKEA",
+    "nom": "LAUTERS Lampadaire, frêne/blanc",
+    "categorie": "lampe",
+    "piece": [
+      "salon",
+      "chambre"
+    ],
+    "dimensions": "",
+    "couleurs": [
+      "bois"
+    ],
+    "style": [
+      "scandinave"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/lauters-lampadaire-frene-blanc__0663863_pe712536_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/lauters-lampadaire-frene-blanc-30405042/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-041",
+    "marque": "IKEA",
+    "nom": "RINGSTA / SKAFTET Lampadaire, blanc/pied laiton",
+    "categorie": "lampe",
+    "piece": [
+      "salon",
+      "chambre"
+    ],
+    "dimensions": "",
+    "couleurs": [
+      "doré"
+    ],
+    "style": [
+      "luxe",
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/ringsta-skaftet-lampadaire-blanc-pied-laiton__0856894_pe780850_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/ringsta-skaftet-lampadaire-blanc-pied-laiton-s59385958/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-042",
+    "marque": "IKEA",
+    "nom": "MISTERHULT Suspension, bambou fait main",
+    "categorie": "lampe",
+    "piece": [
+      "salon",
+      "salle à manger"
+    ],
+    "dimensions": "Ø45 cm",
+    "couleurs": [
+      "naturel"
+    ],
+    "style": [
+      "bohème",
+      "scandinave"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/misterhult-suspension-bambou-fait-main__0794605_pe765667_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/misterhult-suspension-bambou-fait-main-90441018/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-043",
+    "marque": "IKEA",
+    "nom": "KVÄLLSDOPP / SKAFTET Suspension, laitonné",
+    "categorie": "lampe",
+    "piece": [
+      "salon",
+      "salle à manger"
+    ],
+    "dimensions": "Ø52 cm",
+    "couleurs": [
+      "doré"
+    ],
+    "style": [
+      "luxe",
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/kvaellsdopp-skaftet-suspension-laitonne__1544273_pe1019137_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/kvaellsdopp-skaftet-suspension-laitonne-s79626914/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-044",
+    "marque": "IKEA",
+    "nom": "STOENSE Tapis poils ras, blanc cassé",
+    "categorie": "tapis",
+    "piece": [
+      "salon",
+      "chambre"
+    ],
+    "dimensions": "200x300 cm",
+    "couleurs": [
+      "blanc"
+    ],
+    "style": [
+      "scandinave",
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/stoense-tapis-poils-ras-blanc-casse__0624402_pe691814_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/stoense-tapis-poils-ras-blanc-casse-20426808/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-045",
+    "marque": "IKEA",
+    "nom": "LOHALS Tapis tissé à plat, naturel",
+    "categorie": "tapis",
+    "piece": [
+      "salon",
+      "chambre"
+    ],
+    "dimensions": "133x195 cm",
+    "couleurs": [
+      "naturel"
+    ],
+    "style": [
+      "bohème",
+      "scandinave"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/lohals-tapis-tisse-a-plat-naturel__0280221_pe419173_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/lohals-tapis-tisse-a-plat-naturel-30511288/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-046",
+    "marque": "IKEA",
+    "nom": "TIPHEDE Tapis tissé à plat, naturel/noir",
+    "categorie": "tapis",
+    "piece": [
+      "salon"
+    ],
+    "dimensions": "120x180 cm",
+    "couleurs": [
+      "beige"
+    ],
+    "style": [
+      "bohème",
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/tiphede-tapis-tisse-a-plat-naturel-noir__0772066_pe755879_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/tiphede-tapis-tisse-a-plat-naturel-noir-40456757/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-047",
+    "marque": "IKEA",
+    "nom": "GINSTMOTT Rideaux, 2 pièces, beige",
+    "categorie": "rideaux",
+    "piece": [
+      "salon",
+      "chambre"
+    ],
+    "dimensions": "145x300 cm",
+    "couleurs": [
+      "beige"
+    ],
+    "style": [
+      "scandinave",
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/ginstmott-rideaux-2-pieces-beige-ruflette__1308585_pe939896_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/hilja-rideaux-2-pieces-blanc-40430814/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-048",
+    "marque": "IKEA",
+    "nom": "VADHOLMA Îlot pour cuisine, noir/chêne",
+    "categorie": "îlot",
+    "piece": [
+      "cuisine"
+    ],
+    "dimensions": "126x79x90 cm",
+    "couleurs": [
+      "chêne"
+    ],
+    "style": [
+      "industriel",
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/vadholma-ilot-pour-cuisine-noir-chene__0736820_pe740762_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/vadholma-ilot-pour-cuisine-noir-chene-20359154/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-049",
+    "marque": "IKEA",
+    "nom": "TORNVIKEN Îlot pour cuisine, blanc cassé/chêne",
+    "categorie": "îlot",
+    "piece": [
+      "cuisine"
+    ],
+    "dimensions": "126x77 cm",
+    "couleurs": [
       "blanc"
     ],
     "style": [
       "familial",
       "scandinave"
     ],
-    "image_url": "https://www.ikea.com/be/fr/images/products/ektorp-canape-3-places-vittaryd-beige-001.jpg",
-    "lien_produit": "https://www.ikea.com/be/fr/p/ektorp-canape-3-places-vittaryd-beige-001/",
+    "image_url": "https://www.ikea.com/be/fr/images/products/tornviken-ilot-pour-cuisine-blanc-casse-chene__0736817_pe740760_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/tornviken-ilot-pour-cuisine-blanc-casse-chene-40391657/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-050",
+    "marque": "IKEA",
+    "nom": "TONSTAD Table de chevet, plaqué chêne",
+    "categorie": "table de chevet",
+    "piece": [
+      "chambre"
+    ],
+    "dimensions": "40x40x59 cm",
+    "couleurs": [
+      "chêne"
+    ],
+    "style": [
+      "scandinave",
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/tonstad-table-chevet-plaque-chene__1247217_pe922597_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/tonstad-table-chevet-plaque-chene-80489322/",
+    "en_stock": true
+  },
+  {
+    "id": "IKEA-051",
+    "marque": "IKEA",
+    "nom": "RÅDMANSÖ Table de chevet, brun motif noyer",
+    "categorie": "table de chevet",
+    "piece": [
+      "chambre"
+    ],
+    "dimensions": "54x38x58 cm",
+    "couleurs": [
+      "noyer"
+    ],
+    "style": [
+      "moderne"
+    ],
+    "image_url": "https://www.ikea.com/be/fr/images/products/radmansoe-table-de-chevet-brun-motif-noyer__1384141_pe962860_s5.jpg",
+    "lien_produit": "https://www.ikea.com/be/fr/p/radmansoe-table-de-chevet-brun-motif-noyer-80593597/",
     "en_stock": true
   }
 ]
